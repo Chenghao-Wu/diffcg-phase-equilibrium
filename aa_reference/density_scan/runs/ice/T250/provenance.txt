@@ -1,0 +1,6 @@
+2026-10-12 09:45:00 ice T250 | start /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/ice_ref/configs/ice_ih_p0.gro | top /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/ice_ref/topol.top | host cpu8358n7 | job 3045557
+2026-10-12 09:45:00 GROMACS version:    2023.2 | ntomp 8 | nsteps eq/prod 1000000/5000000 | seeds 302506/302507
+2026-10-12 09:45:01 EM done
+2026-10-12 09:51:03 NPT eq done
+2026-10-12 10:21:24 NPT prod done
+2026-10-12 10:21:27 density.json written

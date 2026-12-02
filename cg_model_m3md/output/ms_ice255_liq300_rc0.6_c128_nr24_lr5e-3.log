@@ -1,0 +1,912 @@
+E1005 14:13:57.461149 2326427 numa_hwloc.cc:121] Call to hwloc_set_cpubind() failed: Invalid argument [22]
+system ice: tip4pice_ice_T255_osite | N=1024 box=[3.63022   3.1438665 2.9566433] T=255.0 K mapping=o-site-v1 | P_ref=-2.06 bar (axes) | reset_from_ref=True
+system liq: tip4pice_liq_T300_osite | N=1000 box=[3.11196 3.11196 3.11196] T=300.0 K mapping=o-site-v1 | P_ref=7.81 bar (scalar) | reset_from_ref=False
+descriptor calibrated (standardize) on r_init of ['ice', 'liq'] -> output/ms_ice255_liq300_rc0.6_c128_nr24_lr5e-3/descriptor_stats.npz
+dpa4c trainable parameters: 631530 | config: {'rcut': 0.6, 'channels': 128, 'lmax': 2, 'n_radial': 24, 'radial_modes': 0, 'neuron': (64, 64, 64)}
+sampling per system: 70.0 ps (10.0 ps equilibration), 600 frames, dt 0.004 ps, Langevin gamma 1.0 /ps
+loss = sum_s [1.0 * rdf_mse_s + 1e-07 * Ppen_s]; Adam(0.9, 0.999), lr 0.005 * 0.002^(t/300)
+ice: neighbor capacity 21900
+liq: neighbor capacity 23872
+initial ice trajectory: 1.01 min, CHILL+ ice-like 0.001
+initial liq trajectory: 1.03 min, CHILL+ ice-like 0.003
+[Propagate] ice ESS 600.0 (540.0) -> resample False | liq ESS 600.0 (540.0) -> resample False
+epoch 0: loss=0.94798 |grad|=2.40e-01 ice mse=0.68763 P=8734 bar (xx/yy/zz 8740/8733/8727) [target -2.1] | liq mse=0.17575 P=12536 bar [target 7.8] [3.2 min]
+  [timing] ice_ess+sample=1.2s liq_ess+sample=0.8s loss+grad=63.0s epoch=72.6s mem_peak=3.32GB
+[Propagate] ice ESS 4.4 (540.0) -> resample True, ice-like 0.004 | liq ESS 3.2 (540.0) -> resample True, ice-like 0.004
+epoch 1: loss=0.91624 |grad|=1.11e+00 ice mse=0.65506 P=9603 bar (xx/yy/zz 9602/9601/9605) [target -2.1] | liq mse=0.16314 P=13352 bar [target 7.8] [5.1 min]
+  [timing] ice_ess+sample=45.5s liq_ess+sample=48.9s loss+grad=17.3s epoch=112.4s mem_peak=3.37GB
+[Propagate] ice ESS 1.2 (540.0) -> resample True, ice-like 0.002 | liq ESS 2.6 (540.0) -> resample True, ice-like 0.005
+epoch 2: loss=0.61704 |grad|=5.86e+00 ice mse=0.22288 P=21266 bar (xx/yy/zz 21292/21263/21242) [target -2.1] | liq mse=0.02638 P=23710 bar [target 7.8] [7.0 min]
+  [timing] ice_ess+sample=45.6s liq_ess+sample=51.8s loss+grad=17.6s epoch=115.8s mem_peak=3.37GB
+[Propagate] ice ESS 1.0 (540.0) -> resample True, ice-like 0.003 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.003
+epoch 3: loss=0.65415 |grad|=3.35e+00 ice mse=0.45912 P=10436 bar (xx/yy/zz 10437/10431/10440) [target -2.1] | liq mse=0.08030 P=14408 bar [target 7.8] [9.0 min]
+  [timing] ice_ess+sample=46.7s liq_ess+sample=52.2s loss+grad=17.6s epoch=117.2s mem_peak=3.38GB
+[Propagate] ice ESS 1.0 (540.0) -> resample True, ice-like 0.003 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.004
+epoch 4: loss=0.44229 |grad|=1.41e+00 ice mse=0.28121 P=10659 bar (xx/yy/zz 10681/10647/10650) [target -2.1] | liq mse=0.04574 P=14305 bar [target 7.8] [10.9 min]
+  [timing] ice_ess+sample=45.5s liq_ess+sample=51.8s loss+grad=17.6s epoch=115.6s mem_peak=3.38GB
+[Propagate] ice ESS 1.1 (540.0) -> resample True, ice-like 0.000 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.001
+epoch 5: loss=1.60121 |grad|=5.20e+01 ice mse=0.57663 P=22615 bar (xx/yy/zz 22640/22560/22646) [target -2.1] | liq mse=0.52405 P=29480 bar [target 7.8] [12.9 min]
+  [timing] ice_ess+sample=46.5s liq_ess+sample=51.6s loss+grad=17.3s epoch=116.1s mem_peak=3.39GB
+[Propagate] ice ESS 1.0 (540.0) -> resample True, ice-like 0.005 | liq ESS 1.6 (540.0) -> resample True, ice-like 0.007
+epoch 6: loss=0.43911 |grad|=1.80e+00 ice mse=0.31947 P=8093 bar (xx/yy/zz 8121/8068/8091) [target -2.1] | liq mse=0.04526 P=11821 bar [target 7.8] [14.8 min]
+  [timing] ice_ess+sample=46.8s liq_ess+sample=50.2s loss+grad=17.8s epoch=115.8s mem_peak=3.39GB
+[Propagate] ice ESS 1.0 (540.0) -> resample True, ice-like 0.002 | liq ESS 2.6 (540.0) -> resample True, ice-like 0.006
+epoch 7: loss=0.45138 |grad|=2.22e+00 ice mse=0.34239 P=7456 bar (xx/yy/zz 7465/7445/7457) [target -2.1] | liq mse=0.04576 P=10904 bar [target 7.8] [16.7 min]
+  [timing] ice_ess+sample=47.2s liq_ess+sample=50.1s loss+grad=17.7s epoch=115.7s mem_peak=3.39GB
+[Propagate] ice ESS 1.1 (540.0) -> resample True, ice-like 0.003 | liq ESS 1.2 (540.0) -> resample True, ice-like 0.004
+epoch 8: loss=0.50813 |grad|=9.81e+00 ice mse=0.38689 P=7861 bar (xx/yy/zz 7865/7855/7863) [target -2.1] | liq mse=0.05384 P=11144 bar [target 7.8] [18.7 min]
+  [timing] ice_ess+sample=47.3s liq_ess+sample=52.4s loss+grad=17.5s epoch=117.9s mem_peak=3.39GB
+[Propagate] ice ESS 2.0 (540.0) -> resample True, ice-like 0.004 | liq ESS 2.5 (540.0) -> resample True, ice-like 0.005
+epoch 9: loss=0.48117 |grad|=8.28e+00 ice mse=0.36449 P=7824 bar (xx/yy/zz 7808/7840/7823) [target -2.1] | liq mse=0.05081 P=10979 bar [target 7.8] [20.6 min]
+  [timing] ice_ess+sample=47.1s liq_ess+sample=52.8s loss+grad=17.6s epoch=118.1s mem_peak=3.40GB
+[Propagate] ice ESS 1.0 (540.0) -> resample True, ice-like 0.005 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.005
+epoch 10: loss=0.43167 |grad|=3.89e+00 ice mse=0.32035 P=7230 bar (xx/yy/zz 7219/7273/7199) [target -2.1] | liq mse=0.05403 P=10286 bar [target 7.8] [22.6 min]
+  [timing] ice_ess+sample=46.9s liq_ess+sample=52.8s loss+grad=17.5s epoch=117.8s mem_peak=3.40GB
+[Propagate] ice ESS 3.1 (540.0) -> resample True, ice-like 0.003 | liq ESS 2.8 (540.0) -> resample True, ice-like 0.002
+epoch 11: loss=0.36138 |grad|=3.20e+00 ice mse=0.26787 P=6652 bar (xx/yy/zz 6648/6657/6651) [target -2.1] | liq mse=0.04477 P=9500 bar [target 7.8] [24.5 min]
+  [timing] ice_ess+sample=47.1s liq_ess+sample=49.4s loss+grad=17.4s epoch=114.6s mem_peak=3.40GB
+[Propagate] ice ESS 1.1 (540.0) -> resample True, ice-like 0.004 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.005
+epoch 12: loss=0.26752 |grad|=1.92e+00 ice mse=0.20075 P=6326 bar (xx/yy/zz 6354/6313/6312) [target -2.1] | liq mse=0.02226 P=9100 bar [target 7.8] [26.4 min]
+  [timing] ice_ess+sample=46.0s liq_ess+sample=51.6s loss+grad=17.5s epoch=115.8s mem_peak=3.40GB
+[Propagate] ice ESS 1.0 (540.0) -> resample True, ice-like 0.006 | liq ESS 1.1 (540.0) -> resample True, ice-like 0.006
+epoch 13: loss=0.28707 |grad|=1.11e+01 ice mse=0.20185 P=6432 bar (xx/yy/zz 6394/6474/6426) [target -2.1] | liq mse=0.04012 P=9115 bar [target 7.8] [28.4 min]
+  [timing] ice_ess+sample=45.3s liq_ess+sample=52.1s loss+grad=17.6s epoch=115.7s mem_peak=3.40GB
+[Propagate] ice ESS 1.3 (540.0) -> resample True, ice-like 0.004 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.003
+epoch 14: loss=0.22074 |grad|=7.84e+00 ice mse=0.17400 P=4338 bar (xx/yy/zz 4338/4326/4349) [target -2.1] | liq mse=0.02217 P=7003 bar [target 7.8] [30.3 min]
+  [timing] ice_ess+sample=45.5s liq_ess+sample=52.0s loss+grad=17.6s epoch=115.7s mem_peak=3.40GB
+[Propagate] ice ESS 1.3 (540.0) -> resample True, ice-like 0.006 | liq ESS 1.7 (540.0) -> resample True, ice-like 0.005
+epoch 15: loss=0.18733 |grad|=2.81e+00 ice mse=0.15622 P=2681 bar (xx/yy/zz 2683/2645/2715) [target -2.1] | liq mse=0.01831 P=5309 bar [target 7.8] [32.2 min]
+  [timing] ice_ess+sample=45.6s liq_ess+sample=52.7s loss+grad=17.6s epoch=116.5s mem_peak=3.40GB
+[Propagate] ice ESS 1.1 (540.0) -> resample True, ice-like 0.009 | liq ESS 3.1 (540.0) -> resample True, ice-like 0.004
+epoch 16: loss=0.18274 |grad|=3.06e+00 ice mse=0.14273 P=1562 bar (xx/yy/zz 1542/1577/1566) [target -2.1] | liq mse=0.03358 P=3916 bar [target 7.8] [34.2 min]
+  [timing] ice_ess+sample=47.4s liq_ess+sample=53.0s loss+grad=17.6s epoch=118.7s mem_peak=3.40GB
+[Propagate] ice ESS 1.6 (540.0) -> resample True, ice-like 0.007 | liq ESS 4.2 (540.0) -> resample True, ice-like 0.005
+epoch 17: loss=0.17158 |grad|=2.51e+00 ice mse=0.13618 P=675 bar (xx/yy/zz 689/661/675) [target -2.1] | liq mse=0.03192 P=3026 bar [target 7.8] [36.2 min]
+  [timing] ice_ess+sample=47.7s liq_ess+sample=53.1s loss+grad=17.7s epoch=119.2s mem_peak=3.40GB
+[Propagate] ice ESS 1.8 (540.0) -> resample True, ice-like 0.005 | liq ESS 1.6 (540.0) -> resample True, ice-like 0.005
+epoch 18: loss=0.15677 |grad|=3.47e+00 ice mse=0.13831 P=111 bar (xx/yy/zz 94/113/127) [target -2.1] | liq mse=0.01589 P=2669 bar [target 7.8] [38.1 min]
+  [timing] ice_ess+sample=47.4s liq_ess+sample=50.0s loss+grad=17.6s epoch=115.7s mem_peak=3.40GB
+[Propagate] ice ESS 2.9 (540.0) -> resample True, ice-like 0.007 | liq ESS 2.7 (540.0) -> resample True, ice-like 0.007
+epoch 19: loss=0.14332 |grad|=8.38e-01 ice mse=0.12377 P=-883 bar (xx/yy/zz -866/-885/-898) [target -2.1] | liq mse=0.01840 P=1551 bar [target 7.8] [40.0 min]
+  [timing] ice_ess+sample=46.1s liq_ess+sample=49.5s loss+grad=17.6s epoch=114.1s mem_peak=3.40GB
+[Propagate] ice ESS 1.1 (540.0) -> resample True, ice-like 0.008 | liq ESS 2.3 (540.0) -> resample True, ice-like 0.009
+epoch 20: loss=0.14811 |grad|=1.92e+00 ice mse=0.11811 P=-1807 bar (xx/yy/zz -1799/-1785/-1835) [target -2.1] | liq mse=0.02877 P=360 bar [target 7.8] [42.0 min]
+  [timing] ice_ess+sample=47.5s liq_ess+sample=53.1s loss+grad=17.7s epoch=119.0s mem_peak=3.40GB
+[Propagate] ice ESS 9.1 (540.0) -> resample True, ice-like 0.011 | liq ESS 5.8 (540.0) -> resample True, ice-like 0.009
+epoch 21: loss=0.14243 |grad|=1.06e+00 ice mse=0.11291 P=-2174 bar (xx/yy/zz -2168/-2160/-2193) [target -2.1] | liq mse=0.02780 P=-136 bar [target 7.8] [44.0 min]
+  [timing] ice_ess+sample=47.6s liq_ess+sample=50.0s loss+grad=17.7s epoch=116.0s mem_peak=3.40GB
+[Propagate] ice ESS 2.1 (540.0) -> resample True, ice-like 0.007 | liq ESS 4.1 (540.0) -> resample True, ice-like 0.005
+epoch 22: loss=0.13048 |grad|=6.07e-01 ice mse=0.10967 P=-2165 bar (xx/yy/zz -2176/-2142/-2177) [target -2.1] | liq mse=0.01911 P=-57 bar [target 7.8] [45.9 min]
+  [timing] ice_ess+sample=46.2s liq_ess+sample=49.6s loss+grad=17.7s epoch=114.3s mem_peak=3.40GB
+[Propagate] ice ESS 1.6 (540.0) -> resample True, ice-like 0.012 | liq ESS 6.8 (540.0) -> resample True, ice-like 0.007
+epoch 23: loss=0.12708 |grad|=1.53e+00 ice mse=0.10899 P=-1874 bar (xx/yy/zz -1870/-1855/-1898) [target -2.1] | liq mse=0.01680 P=248 bar [target 7.8] [47.8 min]
+  [timing] ice_ess+sample=47.5s liq_ess+sample=53.2s loss+grad=17.8s epoch=119.2s mem_peak=3.40GB
+[Propagate] ice ESS 1.6 (540.0) -> resample True, ice-like 0.007 | liq ESS 1.3 (540.0) -> resample True, ice-like 0.008
+epoch 24: loss=0.11729 |grad|=1.29e+00 ice mse=0.09456 P=-1815 bar (xx/yy/zz -1821/-1841/-1784) [target -2.1] | liq mse=0.02151 P=263 bar [target 7.8] [49.8 min]
+  [timing] ice_ess+sample=47.6s liq_ess+sample=50.0s loss+grad=17.7s epoch=116.0s mem_peak=3.40GB
+[Propagate] ice ESS 1.2 (540.0) -> resample True, ice-like 0.015 | liq ESS 1.2 (540.0) -> resample True, ice-like 0.011
+epoch 25: loss=0.11114 |grad|=1.60e+00 ice mse=0.08446 P=-1525 bar (xx/yy/zz -1523/-1552/-1501) [target -2.1] | liq mse=0.02578 P=388 bar [target 7.8] [51.7 min]
+  [timing] ice_ess+sample=46.3s liq_ess+sample=49.7s loss+grad=17.7s epoch=114.4s mem_peak=3.40GB
+[Propagate] ice ESS 1.9 (540.0) -> resample True, ice-like 0.010 | liq ESS 15.6 (540.0) -> resample True, ice-like 0.011
+epoch 26: loss=0.10420 |grad|=1.34e+00 ice mse=0.08256 P=-1017 bar (xx/yy/zz -1019/-986/-1048) [target -2.1] | liq mse=0.02099 P=881 bar [target 7.8] [53.7 min]
+  [timing] ice_ess+sample=47.7s liq_ess+sample=53.3s loss+grad=17.7s epoch=119.4s mem_peak=3.40GB
+[Propagate] ice ESS 2.7 (540.0) -> resample True, ice-like 0.015 | liq ESS 6.2 (540.0) -> resample True, ice-like 0.009
+epoch 27: loss=0.10201 |grad|=1.30e+00 ice mse=0.08945 P=-402 bar (xx/yy/zz -396/-384/-426) [target -2.1] | liq mse=0.01178 P=1422 bar [target 7.8] [55.6 min]
+  [timing] ice_ess+sample=47.6s liq_ess+sample=50.1s loss+grad=17.7s epoch=116.0s mem_peak=3.40GB
+[Propagate] ice ESS 1.2 (540.0) -> resample True, ice-like 0.015 | liq ESS 4.0 (540.0) -> resample True, ice-like 0.009
+epoch 28: loss=0.09922 |grad|=2.68e+00 ice mse=0.08812 P=-292 bar (xx/yy/zz -296/-269/-311) [target -2.1] | liq mse=0.01037 P=1392 bar [target 7.8] [57.5 min]
+  [timing] ice_ess+sample=46.4s liq_ess+sample=49.7s loss+grad=17.6s epoch=114.9s mem_peak=3.40GB
+[Propagate] ice ESS 3.3 (540.0) -> resample True, ice-like 0.021 | liq ESS 1.2 (540.0) -> resample True, ice-like 0.020
+epoch 29: loss=0.08921 |grad|=1.11e+01 ice mse=0.06998 P=-719 bar (xx/yy/zz -739/-704/-713) [target -2.1] | liq mse=0.01887 P=706 bar [target 7.8] [59.5 min]
+  [timing] ice_ess+sample=47.9s liq_ess+sample=53.6s loss+grad=17.7s epoch=119.9s mem_peak=3.40GB
+[Propagate] ice ESS 1.0 (540.0) -> resample True, ice-like 1.000 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.052
+epoch 30: loss=0.08374 |grad|=1.36e+01 ice mse=0.00151 P=-3857 bar (xx/yy/zz -3887/-3866/-3816) [target -2.1] | liq mse=0.07607 P=-1452 bar [target 7.8] [61.5 min]
+  [timing] ice_ess+sample=48.2s liq_ess+sample=50.5s loss+grad=17.8s epoch=117.1s mem_peak=3.40GB
+[Propagate] ice ESS 1.3 (540.0) -> resample True, ice-like 0.999 | liq ESS 1.0 (540.0) -> resample True, ice-like 0.064
+epoch 31: loss=0.05684 |grad|=5.65e+00 ice mse=0.00082 P=-66 bar (xx/yy/zz -130/-99/32) [target -2.1] | liq mse=0.05556 P=-1116 bar [target 7.8] [63.4 min]
+  [timing] ice_ess+sample=46.9s liq_ess+sample=49.6s loss+grad=17.7s epoch=114.8s mem_peak=3.40GB
+[Propagate] ice ESS 1.1 (540.0) -> resample True, ice-like 0.998 | liq ESS 1.3 (540.0) -> resample True, ice-like 0.030
+epoch 32: loss=0.04579 |grad|=1.21e+00 ice mse=0.01025 P=4272 bar (xx/yy/zz 4116/4155/4544) [target -2.1] | liq mse=0.02875 P=-633 bar [target 7.8] [65.3 min]
+  [timing] ice_ess+sample=46.6s liq_ess+sample=49.8s loss+grad=17.8s epoch=114.8s mem_peak=3.40GB
+[Propagate] ice ESS 1.4 (540.0) -> resample True, ice-like 0.972 | liq ESS 1.4 (540.0) -> resample True, ice-like 0.026
+epoch 33: loss=0.05786 |grad|=2.64e+00 ice mse=0.02998 P=5087 bar (xx/yy/zz 4914/4917/5431) [target -2.1] | liq mse=0.01844 P=-258 bar [target 7.8] [67.2 min]
+  [timing] ice_ess+sample=46.6s liq_ess+sample=49.5s loss+grad=17.7s epoch=114.5s mem_peak=3.40GB
+[Propagate] ice ESS 20.9 (540.0) -> resample True, ice-like 0.931 | liq ESS 7.1 (540.0) -> resample True, ice-like 0.031
+epoch 34: loss=0.05939 |grad|=4.16e+00 ice mse=0.03342 P=5216 bar (xx/yy/zz 5057/5054/5537) [target -2.1] | liq mse=0.01608 P=19 bar [target 7.8] [69.1 min]
+  [timing] ice_ess+sample=46.7s liq_ess+sample=49.7s loss+grad=17.8s epoch=114.9s mem_peak=3.40GB
+[Propagate] ice ESS 2.7 (540.0) -> resample True, ice-like 0.997 | liq ESS 1.7 (540.0) -> resample True, ice-like 0.040
+epoch 35: loss=0.03997 |grad|=1.51e+00 ice mse=0.01172 P=6265 bar (xx/yy/zz 6181/6169/6443) [target -2.1] | liq mse=0.01400 P=102 bar [target 7.8] [71.1 min]
+  [timing] ice_ess+sample=46.6s liq_ess+sample=50.9s loss+grad=17.7s epoch=115.8s mem_peak=3.40GB
+[Propagate] ice ESS 1.2 (540.0) -> resample True, ice-like 0.999 | liq ESS 5.1 (540.0) -> resample True, ice-like 0.041
+epoch 36: loss=0.02799 |grad|=3.48e-01 ice mse=0.00200 P=5283 bar (xx/yy/zz 5298/5285/5266) [target -2.1] | liq mse=0.01583 P=264 bar [target 7.8] [73.0 min]
+  [timing] ice_ess+sample=48.5s liq_ess+sample=50.7s loss+grad=17.7s epoch=117.5s mem_peak=3.40GB
+[Propagate] ice ESS 4.5 (540.0) -> resample True, ice-like 1.000 | liq ESS 1.5 (540.0) -> resample True, ice-like 0.059
+epoch 37: loss=0.03014 |grad|=1.88e+00 ice mse=0.00525 P=3278 bar (xx/yy/zz 3365/3389/3080) [target -2.1] | liq mse=0.02091 P=428 bar [target 7.8] [75.0 min]
+  [timing] ice_ess+sample=48.5s liq_ess+sample=49.7s loss+grad=17.6s epoch=116.4s mem_peak=3.40GB
+[Propagate] ice ESS 13.6 (540.0) -> resample True, ice-like 1.000 | liq ESS 17.3 (540.0) -> resample True, ice-like 0.076
+epoch 38: loss=0.03438 |grad|=2.08e+00 ice mse=0.01107 P=1831 bar (xx/yy/zz 1985/1976/1532) [target -2.1] | liq mse=0.02204 P=335 bar [target 7.8] [76.9 min]
+  [timing] ice_ess+sample=46.7s liq_ess+sample=49.7s loss+grad=17.7s epoch=114.8s mem_peak=3.40GB
+[Propagate] ice ESS 211.7 (540.0) -> resample True, ice-like 0.999 | liq ESS 6.5 (540.0) -> resample True, ice-like 0.049
+epoch 39: loss=0.02764 |grad|=1.75e+00 ice mse=0.01082 P=1736 bar (xx/yy/zz 1895/1880/1433) [target -2.1] | liq mse=0.01568 P=-262 bar [target 7.8] [78.8 min]
+  [timing] ice_ess+sample=48.4s liq_ess+sample=50.6s loss+grad=17.6s epoch=117.4s mem_peak=3.40GB
+[Propagate] ice ESS 115.3 (540.0) -> resample True, ice-like 1.000 | liq ESS 4.4 (540.0) -> resample True, ice-like 0.030
+epoch 40: loss=0.01951 |grad|=1.05e+00 ice mse=0.00690 P=2458 bar (xx/yy/zz 2606/2655/2114) [target -2.1] | liq mse=0.01017 P=-784 bar [target 7.8] [80.8 min]
+  [timing] ice_ess+sample=48.4s liq_ess+sample=49.7s loss+grad=17.5s epoch=116.9s mem_peak=3.40GB
+[Propagate] ice ESS 9.8 (540.0) -> resample True, ice-like 0.999 | liq ESS 3.2 (540.0) -> resample True, ice-like 0.024
+epoch 41: loss=0.01623 |grad|=3.53e-01 ice mse=0.00174 P=3293 bar (xx/yy/zz 3434/3430/3016) [target -2.1] | liq mse=0.01002 P=-1190 bar [target 7.8] [82.7 min]
+  [timing] ice_ess+sample=46.8s liq_ess+sample=49.5s loss+grad=17.5s epoch=114.5s mem_peak=3.40GB
+[Propagate] ice ESS 14.2 (540.0) -> resample True, ice-like 0.999 | liq ESS 2.3 (540.0) -> resample True, ice-like 0.021
+epoch 42: loss=0.01835 |grad|=7.30e-01 ice mse=0.00053 P=3581 bar (xx/yy/zz 3705/3697/3339) [target -2.1] | liq mse=0.01243 P=-1409 bar [target 7.8] [84.7 min]
+  [timing] ice_ess+sample=48.6s liq_ess+sample=53.8s loss+grad=17.6s epoch=120.7s mem_peak=3.40GB
+[Propagate] ice ESS 59.0 (540.0) -> resample True, ice-like 0.995 | liq ESS 33.5 (540.0) -> resample True, ice-like 0.015
+epoch 43: loss=0.01989 |grad|=1.06e+00 ice mse=0.00160 P=3193 bar (xx/yy/zz 3307/3287/2985) [target -2.1] | liq mse=0.01358 P=-1654 bar [target 7.8] [86.7 min]
+  [timing] ice_ess+sample=48.2s liq_ess+sample=53.7s loss+grad=17.6s epoch=120.1s mem_peak=3.40GB
+[Propagate] ice ESS 288.0 (540.0) -> resample True, ice-like 0.996 | liq ESS 144.4 (540.0) -> resample True, ice-like 0.022
+epoch 44: loss=0.01565 |grad|=9.72e-01 ice mse=0.00211 P=2600 bar (xx/yy/zz 2746/2725/2328) [target -2.1] | liq mse=0.00989 P=-1796 bar [target 7.8] [88.7 min]
+  [timing] ice_ess+sample=48.1s liq_ess+sample=53.6s loss+grad=17.6s epoch=120.0s mem_peak=3.40GB
+[Propagate] ice ESS 111.9 (540.0) -> resample True, ice-like 0.996 | liq ESS 3.0 (540.0) -> resample True, ice-like 0.014
+epoch 45: loss=0.01143 |grad|=4.87e-01 ice mse=0.00208 P=1825 bar (xx/yy/zz 1946/1976/1554) [target -2.1] | liq mse=0.00637 P=-2194 bar [target 7.8] [90.6 min]
+  [timing] ice_ess+sample=48.1s liq_ess+sample=51.0s loss+grad=17.6s epoch=117.4s mem_peak=3.40GB
+[Propagate] ice ESS 55.9 (540.0) -> resample True, ice-like 1.000 | liq ESS 18.8 (540.0) -> resample True, ice-like 0.017
+epoch 46: loss=0.00989 |grad|=2.31e-01 ice mse=0.00256 P=937 bar (xx/yy/zz 1095/1101/613) [target -2.1] | liq mse=0.00482 P=-2439 bar [target 7.8] [92.6 min]
+  [timing] ice_ess+sample=48.7s liq_ess+sample=50.6s loss+grad=17.6s epoch=117.6s mem_peak=3.40GB
+[Propagate] ice ESS 203.8 (540.0) -> resample True, ice-like 0.997 | liq ESS 10.3 (540.0) -> resample True, ice-like 0.035
+epoch 47: loss=0.01063 |grad|=5.75e-01 ice mse=0.00301 P=172 bar (xx/yy/zz 348/346/-179) [target -2.1] | liq mse=0.00525 P=-2530 bar [target 7.8] [94.6 min]
+  [timing] ice_ess+sample=48.1s liq_ess+sample=53.7s loss+grad=17.6s epoch=120.1s mem_peak=3.40GB
+[Propagate] ice ESS 392.1 (540.0) -> resample True, ice-like 0.999 | liq ESS 10.3 (540.0) -> resample True, ice-like 0.019
+epoch 48: loss=0.01029 |grad|=5.95e-01 ice mse=0.00202 P=-375 bar (xx/yy/zz -208/-215/-702) [target -2.1] | liq mse=0.00600 P=-2457 bar [target 7.8] [96.6 min]
+  [timing] ice_ess+sample=48.7s liq_ess+sample=53.6s loss+grad=17.6s epoch=120.6s mem_peak=3.40GB
+[Propagate] ice ESS 177.3 (540.0) -> resample True, ice-like 0.999 | liq ESS 161.9 (540.0) -> resample True, ice-like 0.031
+epoch 49: loss=0.00924 |grad|=4.51e-01 ice mse=0.00117 P=-592 bar (xx/yy/zz -451/-460/-865) [target -2.1] | liq mse=0.00618 P=-2187 bar [target 7.8] [98.6 min]
+  [timing] ice_ess+sample=48.8s liq_ess+sample=53.5s loss+grad=17.6s epoch=120.6s mem_peak=3.40GB
+[Propagate] ice ESS 53.5 (540.0) -> resample True, ice-like 1.000 | liq ESS 160.0 (540.0) -> resample True, ice-like 0.022
+epoch 50: loss=0.00743 |grad|=2.07e-01 ice mse=0.00053 P=-441 bar (xx/yy/zz -313/-302/-708) [target -2.1] | liq mse=0.00551 P=-1888 bar [target 7.8] [100.6 min]
+  [timing] ice_ess+sample=48.2s liq_ess+sample=53.3s loss+grad=17.6s epoch=119.8s mem_peak=3.40GB
+[Propagate] ice ESS 100.9 (540.0) -> resample True, ice-like 0.998 | liq ESS 36.5 (540.0) -> resample True, ice-like 0.014
+epoch 51: loss=0.00679 |grad|=3.33e-01 ice mse=0.00101 P=-174 bar (xx/yy/zz -37/-77/-408) [target -2.1] | liq mse=0.00497 P=-1470 bar [target 7.8] [102.6 min]
+  [timing] ice_ess+sample=48.4s liq_ess+sample=53.6s loss+grad=17.7s epoch=121.0s mem_peak=3.40GB
+[Propagate] ice ESS 86.6 (540.0) -> resample True, ice-like 0.999 | liq ESS 161.9 (540.0) -> resample True, ice-like 0.022
+epoch 52: loss=0.00697 |grad|=6.36e-01 ice mse=0.00196 P=164 bar (xx/yy/zz 266/268/-40) [target -2.1] | liq mse=0.00457 P=-1083 bar [target 7.8] [104.6 min]
+  [timing] ice_ess+sample=48.4s liq_ess+sample=53.3s loss+grad=17.5s epoch=120.0s mem_peak=3.40GB
+[Propagate] ice ESS 442.1 (540.0) -> resample True, ice-like 0.994 | liq ESS 344.8 (540.0) -> resample True, ice-like 0.019
+epoch 53: loss=0.00742 |grad|=7.78e-01 ice mse=0.00279 P=400 bar (xx/yy/zz 496/495/209) [target -2.1] | liq mse=0.00434 P=-789 bar [target 7.8] [106.6 min]
+  [timing] ice_ess+sample=47.1s liq_ess+sample=49.5s loss+grad=17.6s epoch=114.8s mem_peak=3.40GB
+[Propagate] ice ESS 455.3 (540.0) -> resample True, ice-like 0.997 | liq ESS 478.4 (540.0) -> resample True, ice-like 0.015
+epoch 54: loss=0.00637 |grad|=6.75e-01 ice mse=0.00222 P=566 bar (xx/yy/zz 645/639/414) [target -2.1] | liq mse=0.00390 P=-585 bar [target 7.8] [108.5 min]
+  [timing] ice_ess+sample=47.0s liq_ess+sample=49.4s loss+grad=17.7s epoch=114.7s mem_peak=3.40GB
+[Propagate] ice ESS 215.2 (540.0) -> resample True, ice-like 0.997 | liq ESS 307.7 (540.0) -> resample True, ice-like 0.018
+epoch 55: loss=0.00506 |grad|=4.39e-01 ice mse=0.00135 P=541 bar (xx/yy/zz 636/637/351) [target -2.1] | liq mse=0.00354 P=-360 bar [target 7.8] [110.4 min]
+  [timing] ice_ess+sample=47.0s liq_ess+sample=52.7s loss+grad=17.4s epoch=117.8s mem_peak=3.40GB
+[Propagate] ice ESS 105.1 (540.0) -> resample True, ice-like 0.993 | liq ESS 314.5 (540.0) -> resample True, ice-like 0.015
+epoch 56: loss=0.00407 |grad|=1.39e-01 ice mse=0.00063 P=535 bar (xx/yy/zz 649/669/286) [target -2.1] | liq mse=0.00330 P=-247 bar [target 7.8] [112.4 min]
+  [timing] ice_ess+sample=46.2s liq_ess+sample=53.2s loss+grad=17.5s epoch=117.6s mem_peak=3.40GB
+[Propagate] ice ESS 144.8 (540.0) -> resample True, ice-like 0.995 | liq ESS 328.2 (540.0) -> resample True, ice-like 0.020
+epoch 57: loss=0.00384 |grad|=1.33e-01 ice mse=0.00064 P=474 bar (xx/yy/zz 583/607/233) [target -2.1] | liq mse=0.00309 P=-170 bar [target 7.8] [114.3 min]
+  [timing] ice_ess+sample=47.0s liq_ess+sample=49.4s loss+grad=17.6s epoch=114.7s mem_peak=3.40GB
+[Propagate] ice ESS 278.3 (540.0) -> resample True, ice-like 0.999 | liq ESS 438.3 (540.0) -> resample True, ice-like 0.021
+epoch 58: loss=0.00416 |grad|=2.70e-01 ice mse=0.00107 P=558 bar (xx/yy/zz 717/686/270) [target -2.1] | liq mse=0.00295 P=-30 bar [target 7.8] [116.2 min]
+  [timing] ice_ess+sample=47.0s liq_ess+sample=49.5s loss+grad=17.5s epoch=114.7s mem_peak=3.40GB
+[Propagate] ice ESS 504.3 (540.0) -> resample True, ice-like 0.999 | liq ESS 458.0 (540.0) -> resample True, ice-like 0.018
+epoch 59: loss=0.00414 |grad|=2.49e-01 ice mse=0.00127 P=647 bar (xx/yy/zz 770/812/358) [target -2.1] | liq mse=0.00270 P=114 bar [target 7.8] [118.1 min]
+  [timing] ice_ess+sample=47.0s liq_ess+sample=49.4s loss+grad=17.6s epoch=114.6s mem_peak=3.40GB
+[Propagate] ice ESS 574.1 (540.0) -> resample False | liq ESS 420.2 (540.0) -> resample True, ice-like 0.022
+epoch 60: loss=0.00388 |grad|=2.36e-01 ice mse=0.00125 P=805 bar (xx/yy/zz 933/969/515) [target -2.1] | liq mse=0.00236 P=257 bar [target 7.8] [119.3 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=49.4s loss+grad=17.6s epoch=68.4s mem_peak=3.40GB
+[Propagate] ice ESS 462.6 (540.0) -> resample True, ice-like 0.999 | liq ESS 331.1 (540.0) -> resample True, ice-like 0.014
+epoch 61: loss=0.00385 |grad|=2.27e-01 ice mse=0.00115 P=1002 bar (xx/yy/zz 1170/1174/662) [target -2.1] | liq mse=0.00225 P=420 bar [target 7.8] [121.2 min]
+  [timing] ice_ess+sample=47.0s liq_ess+sample=52.6s loss+grad=17.5s epoch=117.7s mem_peak=3.40GB
+[Propagate] ice ESS 416.0 (540.0) -> resample True, ice-like 1.000 | liq ESS 295.7 (540.0) -> resample True, ice-like 0.015
+epoch 62: loss=0.00346 |grad|=1.13e-01 ice mse=0.00068 P=1124 bar (xx/yy/zz 1276/1252/845) [target -2.1] | liq mse=0.00221 P=531 bar [target 7.8] [123.2 min]
+  [timing] ice_ess+sample=46.1s liq_ess+sample=53.1s loss+grad=17.4s epoch=117.8s mem_peak=3.40GB
+[Propagate] ice ESS 470.2 (540.0) -> resample True, ice-like 0.999 | liq ESS 410.3 (540.0) -> resample True, ice-like 0.018
+epoch 63: loss=0.00348 |grad|=1.27e-01 ice mse=0.00052 P=1146 bar (xx/yy/zz 1314/1264/860) [target -2.1] | liq mse=0.00236 P=564 bar [target 7.8] [125.2 min]
+  [timing] ice_ess+sample=46.3s liq_ess+sample=53.2s loss+grad=17.5s epoch=117.6s mem_peak=3.40GB
+[Propagate] ice ESS 530.9 (540.0) -> resample True, ice-like 0.998 | liq ESS 532.5 (540.0) -> resample True, ice-like 0.010
+epoch 64: loss=0.00329 |grad|=1.51e-01 ice mse=0.00033 P=1083 bar (xx/yy/zz 1222/1231/797) [target -2.1] | liq mse=0.00239 P=599 bar [target 7.8] [127.1 min]
+  [timing] ice_ess+sample=46.2s liq_ess+sample=53.1s loss+grad=17.5s epoch=117.5s mem_peak=3.40GB
+[Propagate] ice ESS 563.3 (540.0) -> resample False | liq ESS 556.3 (540.0) -> resample False
+epoch 65: loss=0.00295 |grad|=1.28e-01 ice mse=0.00024 P=864 bar (xx/yy/zz 1010/1010/573) [target -2.1] | liq mse=0.00231 P=560 bar [target 7.8] [127.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.7s mem_peak=3.40GB
+[Propagate] ice ESS 437.0 (540.0) -> resample True, ice-like 0.998 | liq ESS 398.9 (540.0) -> resample True, ice-like 0.019
+epoch 66: loss=0.00258 |grad|=1.01e-01 ice mse=0.00022 P=500 bar (xx/yy/zz 622/671/209) [target -2.1] | liq mse=0.00218 P=437 bar [target 7.8] [129.4 min]
+  [timing] ice_ess+sample=46.3s liq_ess+sample=53.1s loss+grad=17.5s epoch=117.6s mem_peak=3.40GB
+[Propagate] ice ESS 522.1 (540.0) -> resample True, ice-like 0.998 | liq ESS 416.1 (540.0) -> resample True, ice-like 0.010
+epoch 67: loss=0.00245 |grad|=1.28e-01 ice mse=0.00036 P=195 bar (xx/yy/zz 348/347/-110) [target -2.1] | liq mse=0.00204 P=256 bar [target 7.8] [131.4 min]
+  [timing] ice_ess+sample=46.2s liq_ess+sample=53.3s loss+grad=17.5s epoch=117.7s mem_peak=3.40GB
+[Propagate] ice ESS 562.4 (540.0) -> resample False | liq ESS 491.6 (540.0) -> resample True, ice-like 0.017
+epoch 68: loss=0.00245 |grad|=1.63e-01 ice mse=0.00042 P=-92 bar (xx/yy/zz 68/58/-402) [target -2.1] | liq mse=0.00200 P=142 bar [target 7.8] [132.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=53.7s loss+grad=17.4s epoch=72.4s mem_peak=3.40GB
+[Propagate] ice ESS 526.8 (540.0) -> resample True, ice-like 0.998 | liq ESS 550.0 (540.0) -> resample False
+epoch 69: loss=0.00238 |grad|=1.59e-01 ice mse=0.00035 P=-229 bar (xx/yy/zz -71/-40/-576) [target -2.1] | liq mse=0.00200 P=61 bar [target 7.8] [133.7 min]
+  [timing] ice_ess+sample=46.9s liq_ess+sample=0.8s loss+grad=17.5s epoch=65.9s mem_peak=3.40GB
+[Propagate] ice ESS 556.9 (540.0) -> resample False | liq ESS 495.0 (540.0) -> resample True, ice-like 0.013
+epoch 70: loss=0.00230 |grad|=1.26e-01 ice mse=0.00026 P=-305 bar (xx/yy/zz -153/-118/-643) [target -2.1] | liq mse=0.00198 P=-12 bar [target 7.8] [134.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=52.5s loss+grad=17.4s epoch=71.5s mem_peak=3.40GB
+[Propagate] ice ESS 375.3 (540.0) -> resample True, ice-like 0.999 | liq ESS 555.1 (540.0) -> resample False
+epoch 71: loss=0.00217 |grad|=4.68e-02 ice mse=0.00020 P=-271 bar (xx/yy/zz -111/-132/-571) [target -2.1] | liq mse=0.00193 P=-46 bar [target 7.8] [135.9 min]
+  [timing] ice_ess+sample=46.0s liq_ess+sample=0.8s loss+grad=17.4s epoch=65.0s mem_peak=3.40GB
+[Propagate] ice ESS 518.3 (540.0) -> resample True, ice-like 0.994 | liq ESS 449.9 (540.0) -> resample True, ice-like 0.014
+epoch 72: loss=0.00213 |grad|=9.11e-02 ice mse=0.00023 P=-264 bar (xx/yy/zz -153/-106/-534) [target -2.1] | liq mse=0.00186 P=-79 bar [target 7.8] [137.9 min]
+  [timing] ice_ess+sample=46.0s liq_ess+sample=52.9s loss+grad=17.5s epoch=117.2s mem_peak=3.40GB
+[Propagate] ice ESS 548.0 (540.0) -> resample False | liq ESS 570.7 (540.0) -> resample False
+epoch 73: loss=0.00212 |grad|=1.32e-01 ice mse=0.00029 P=-215 bar (xx/yy/zz -111/-46/-487) [target -2.1] | liq mse=0.00180 P=-93 bar [target 7.8] [138.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.4s mem_peak=3.40GB
+[Propagate] ice ESS 474.2 (540.0) -> resample True, ice-like 0.997 | liq ESS 507.5 (540.0) -> resample True, ice-like 0.015
+epoch 74: loss=0.00207 |grad|=9.75e-02 ice mse=0.00029 P=-178 bar (xx/yy/zz -5/-23/-506) [target -2.1] | liq mse=0.00175 P=-95 bar [target 7.8] [140.1 min]
+  [timing] ice_ess+sample=47.0s liq_ess+sample=49.5s loss+grad=17.5s epoch=114.7s mem_peak=3.40GB
+[Propagate] ice ESS 583.3 (540.0) -> resample False | liq ESS 579.6 (540.0) -> resample False
+epoch 75: loss=0.00205 |grad|=1.01e-01 ice mse=0.00032 P=-163 bar (xx/yy/zz 2/-10/-480) [target -2.1] | liq mse=0.00169 P=-117 bar [target 7.8] [140.5 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.40GB
+[Propagate] ice ESS 546.9 (540.0) -> resample False | liq ESS 532.2 (540.0) -> resample True, ice-like 0.015
+epoch 76: loss=0.00201 |grad|=1.14e-01 ice mse=0.00034 P=-154 bar (xx/yy/zz 3/-1/-465) [target -2.1] | liq mse=0.00163 P=-213 bar [target 7.8] [141.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=49.5s loss+grad=17.5s epoch=68.5s mem_peak=3.40GB
+[Propagate] ice ESS 503.8 (540.0) -> resample True, ice-like 0.997 | liq ESS 577.9 (540.0) -> resample False
+epoch 77: loss=0.00196 |grad|=1.23e-01 ice mse=0.00032 P=-161 bar (xx/yy/zz -18/-38/-426) [target -2.1] | liq mse=0.00160 P=-225 bar [target 7.8] [142.7 min]
+  [timing] ice_ess+sample=46.9s liq_ess+sample=0.8s loss+grad=17.6s epoch=66.0s mem_peak=3.40GB
+[Propagate] ice ESS 577.5 (540.0) -> resample False | liq ESS 506.1 (540.0) -> resample True, ice-like 0.013
+epoch 78: loss=0.00190 |grad|=8.74e-02 ice mse=0.00028 P=-157 bar (xx/yy/zz -9/-28/-433) [target -2.1] | liq mse=0.00159 P=-175 bar [target 7.8] [143.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=52.5s loss+grad=17.4s epoch=71.4s mem_peak=3.41GB
+[Propagate] ice ESS 509.5 (540.0) -> resample True, ice-like 0.998 | liq ESS 579.8 (540.0) -> resample False
+epoch 79: loss=0.00191 |grad|=5.72e-02 ice mse=0.00027 P=-201 bar (xx/yy/zz -72/-13/-516) [target -2.1] | liq mse=0.00159 P=-170 bar [target 7.8] [145.0 min]
+  [timing] ice_ess+sample=46.2s liq_ess+sample=0.8s loss+grad=17.4s epoch=65.1s mem_peak=3.41GB
+[Propagate] ice ESS 583.1 (540.0) -> resample False | liq ESS 548.0 (540.0) -> resample False
+epoch 80: loss=0.00188 |grad|=5.96e-02 ice mse=0.00025 P=-187 bar (xx/yy/zz -55/3/-509) [target -2.1] | liq mse=0.00159 P=-148 bar [target 7.8] [145.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 558.6 (540.0) -> resample False | liq ESS 524.9 (540.0) -> resample True, ice-like 0.019
+epoch 81: loss=0.00179 |grad|=3.62e-02 ice mse=0.00022 P=-148 bar (xx/yy/zz -15/45/-473) [target -2.1] | liq mse=0.00154 P=-115 bar [target 7.8] [146.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=52.9s loss+grad=17.6s epoch=71.9s mem_peak=3.41GB
+[Propagate] ice ESS 528.6 (540.0) -> resample True, ice-like 0.996 | liq ESS 591.1 (540.0) -> resample False
+epoch 82: loss=0.00172 |grad|=1.35e-02 ice mse=0.00017 P=-37 bar (xx/yy/zz 105/148/-366) [target -2.1] | liq mse=0.00153 P=-70 bar [target 7.8] [147.6 min]
+  [timing] ice_ess+sample=46.9s liq_ess+sample=0.8s loss+grad=17.6s epoch=66.0s mem_peak=3.41GB
+[Propagate] ice ESS 593.1 (540.0) -> resample False | liq ESS 566.7 (540.0) -> resample False
+epoch 83: loss=0.00170 |grad|=8.54e-03 ice mse=0.00015 P=17 bar (xx/yy/zz 161/202/-313) [target -2.1] | liq mse=0.00153 P=-23 bar [target 7.8] [148.0 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.6s epoch=20.4s mem_peak=3.41GB
+[Propagate] ice ESS 577.3 (540.0) -> resample False | liq ESS 532.7 (540.0) -> resample True, ice-like 0.014
+epoch 84: loss=0.00166 |grad|=1.90e-02 ice mse=0.00014 P=66 bar (xx/yy/zz 212/250/-265) [target -2.1] | liq mse=0.00150 P=29 bar [target 7.8] [149.1 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=49.6s loss+grad=17.6s epoch=68.6s mem_peak=3.41GB
+[Propagate] ice ESS 556.9 (540.0) -> resample False | liq ESS 595.3 (540.0) -> resample False
+epoch 85: loss=0.00166 |grad|=2.16e-02 ice mse=0.00013 P=105 bar (xx/yy/zz 253/290/-226) [target -2.1] | liq mse=0.00150 P=61 bar [target 7.8] [149.4 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.6s epoch=19.9s mem_peak=3.41GB
+[Propagate] ice ESS 535.4 (540.0) -> resample True, ice-like 0.997 | liq ESS 585.5 (540.0) -> resample False
+epoch 86: loss=0.00164 |grad|=3.34e-02 ice mse=0.00011 P=86 bar (xx/yy/zz 254/236/-232) [target -2.1] | liq mse=0.00150 P=91 bar [target 7.8] [150.5 min]
+  [timing] ice_ess+sample=47.1s liq_ess+sample=0.8s loss+grad=17.5s epoch=66.1s mem_peak=3.41GB
+[Propagate] ice ESS 596.0 (540.0) -> resample False | liq ESS 572.2 (540.0) -> resample False
+epoch 87: loss=0.00163 |grad|=2.83e-02 ice mse=0.00011 P=102 bar (xx/yy/zz 269/254/-219) [target -2.1] | liq mse=0.00150 P=113 bar [target 7.8] [150.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.6s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 584.3 (540.0) -> resample False | liq ESS 550.8 (540.0) -> resample False
+epoch 88: loss=0.00162 |grad|=2.29e-02 ice mse=0.00011 P=104 bar (xx/yy/zz 272/257/-218) [target -2.1] | liq mse=0.00148 P=131 bar [target 7.8] [151.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 565.2 (540.0) -> resample False | liq ESS 520.3 (540.0) -> resample True, ice-like 0.011
+epoch 89: loss=0.00163 |grad|=2.91e-02 ice mse=0.00011 P=100 bar (xx/yy/zz 270/253/-224) [target -2.1] | liq mse=0.00149 P=94 bar [target 7.8] [152.4 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=53.1s loss+grad=17.6s epoch=72.2s mem_peak=3.41GB
+[Propagate] ice ESS 543.8 (540.0) -> resample False | liq ESS 594.8 (540.0) -> resample False
+epoch 90: loss=0.00162 |grad|=3.44e-02 ice mse=0.00012 P=97 bar (xx/yy/zz 269/251/-227) [target -2.1] | liq mse=0.00148 P=99 bar [target 7.8] [152.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.6s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 529.6 (540.0) -> resample True, ice-like 0.997 | liq ESS 584.2 (540.0) -> resample False
+epoch 91: loss=0.00164 |grad|=4.40e-02 ice mse=0.00014 P=122 bar (xx/yy/zz 276/271/-181) [target -2.1] | liq mse=0.00147 P=103 bar [target 7.8] [153.9 min]
+  [timing] ice_ess+sample=48.4s liq_ess+sample=0.8s loss+grad=17.6s epoch=67.4s mem_peak=3.41GB
+[Propagate] ice ESS 599.0 (540.0) -> resample False | liq ESS 571.9 (540.0) -> resample False
+epoch 92: loss=0.00164 |grad|=4.39e-02 ice mse=0.00015 P=133 bar (xx/yy/zz 285/282/-169) [target -2.1] | liq mse=0.00146 P=105 bar [target 7.8] [154.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.6s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 597.9 (540.0) -> resample False | liq ESS 561.8 (540.0) -> resample False
+epoch 93: loss=0.00163 |grad|=4.12e-02 ice mse=0.00014 P=149 bar (xx/yy/zz 299/297/-150) [target -2.1] | liq mse=0.00146 P=107 bar [target 7.8] [154.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.6s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 594.5 (540.0) -> resample False | liq ESS 552.9 (540.0) -> resample False
+epoch 94: loss=0.00162 |grad|=3.63e-02 ice mse=0.00014 P=167 bar (xx/yy/zz 318/313/-130) [target -2.1] | liq mse=0.00145 P=107 bar [target 7.8] [154.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.6s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 587.6 (540.0) -> resample False | liq ESS 542.1 (540.0) -> resample False
+epoch 95: loss=0.00161 |grad|=3.16e-02 ice mse=0.00013 P=186 bar (xx/yy/zz 338/329/-108) [target -2.1] | liq mse=0.00145 P=107 bar [target 7.8] [155.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.6s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.7 (540.0) -> resample False | liq ESS 530.9 (540.0) -> resample True, ice-like 0.017
+epoch 96: loss=0.00165 |grad|=3.68e-02 ice mse=0.00013 P=203 bar (xx/yy/zz 356/342/-88) [target -2.1] | liq mse=0.00148 P=115 bar [target 7.8] [156.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=50.7s loss+grad=17.7s epoch=69.9s mem_peak=3.41GB
+[Propagate] ice ESS 555.1 (540.0) -> resample False | liq ESS 597.0 (540.0) -> resample False
+epoch 97: loss=0.00164 |grad|=2.74e-02 ice mse=0.00012 P=224 bar (xx/yy/zz 377/359/-65) [target -2.1] | liq mse=0.00148 P=111 bar [target 7.8] [156.7 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.7s epoch=20.0s mem_peak=3.41GB
+[Propagate] ice ESS 529.4 (540.0) -> resample True, ice-like 0.999 | liq ESS 588.2 (540.0) -> resample False
+epoch 98: loss=0.00162 |grad|=2.77e-02 ice mse=0.00011 P=229 bar (xx/yy/zz 390/362/-64) [target -2.1] | liq mse=0.00147 P=102 bar [target 7.8] [157.8 min]
+  [timing] ice_ess+sample=48.3s liq_ess+sample=0.8s loss+grad=17.7s epoch=67.5s mem_peak=3.41GB
+[Propagate] ice ESS 594.4 (540.0) -> resample False | liq ESS 572.4 (540.0) -> resample False
+epoch 99: loss=0.00162 |grad|=1.72e-02 ice mse=0.00011 P=234 bar (xx/yy/zz 398/363/-60) [target -2.1] | liq mse=0.00147 P=94 bar [target 7.8] [158.1 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.7s epoch=20.0s mem_peak=3.41GB
+[Propagate] ice ESS 583.4 (540.0) -> resample False | liq ESS 553.7 (540.0) -> resample False
+epoch 100: loss=0.00161 |grad|=1.75e-02 ice mse=0.00011 P=232 bar (xx/yy/zz 399/358/-61) [target -2.1] | liq mse=0.00146 P=83 bar [target 7.8] [158.5 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.7s epoch=20.0s mem_peak=3.41GB
+[Propagate] ice ESS 572.2 (540.0) -> resample False | liq ESS 538.4 (540.0) -> resample True, ice-like 0.015
+epoch 101: loss=0.00158 |grad|=2.97e-02 ice mse=0.00012 P=221 bar (xx/yy/zz 390/344/-70) [target -2.1] | liq mse=0.00143 P=105 bar [target 7.8] [159.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=50.3s loss+grad=17.4s epoch=69.2s mem_peak=3.41GB
+[Propagate] ice ESS 568.2 (540.0) -> resample False | liq ESS 599.3 (540.0) -> resample False
+epoch 102: loss=0.00158 |grad|=2.89e-02 ice mse=0.00012 P=197 bar (xx/yy/zz 367/319/-95) [target -2.1] | liq mse=0.00143 P=87 bar [target 7.8] [159.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 571.0 (540.0) -> resample False | liq ESS 597.2 (540.0) -> resample False
+epoch 103: loss=0.00157 |grad|=2.28e-02 ice mse=0.00012 P=164 bar (xx/yy/zz 333/287/-129) [target -2.1] | liq mse=0.00142 P=69 bar [target 7.8] [160.3 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 576.5 (540.0) -> resample False | liq ESS 592.3 (540.0) -> resample False
+epoch 104: loss=0.00156 |grad|=1.46e-02 ice mse=0.00012 P=126 bar (xx/yy/zz 294/251/-167) [target -2.1] | liq mse=0.00142 P=48 bar [target 7.8] [160.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 581.8 (540.0) -> resample False | liq ESS 581.8 (540.0) -> resample False
+epoch 105: loss=0.00155 |grad|=6.89e-03 ice mse=0.00012 P=85 bar (xx/yy/zz 251/210/-207) [target -2.1] | liq mse=0.00142 P=27 bar [target 7.8] [160.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 583.9 (540.0) -> resample False | liq ESS 570.1 (540.0) -> resample False
+epoch 106: loss=0.00155 |grad|=9.78e-03 ice mse=0.00012 P=49 bar (xx/yy/zz 215/176/-243) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [161.3 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.4s mem_peak=3.41GB
+[Propagate] ice ESS 583.8 (540.0) -> resample False | liq ESS 557.9 (540.0) -> resample False
+epoch 107: loss=0.00155 |grad|=1.62e-02 ice mse=0.00012 P=21 bar (xx/yy/zz 185/148/-271) [target -2.1] | liq mse=0.00141 P=-9 bar [target 7.8] [161.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 582.7 (540.0) -> resample False | liq ESS 550.8 (540.0) -> resample False
+epoch 108: loss=0.00156 |grad|=1.99e-02 ice mse=0.00013 P=-0 bar (xx/yy/zz 163/128/-293) [target -2.1] | liq mse=0.00141 P=-24 bar [target 7.8] [161.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 582.0 (540.0) -> resample False | liq ESS 548.6 (540.0) -> resample False
+epoch 109: loss=0.00155 |grad|=2.01e-02 ice mse=0.00013 P=-14 bar (xx/yy/zz 150/116/-306) [target -2.1] | liq mse=0.00141 P=-34 bar [target 7.8] [162.3 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 580.7 (540.0) -> resample False | liq ESS 554.0 (540.0) -> resample False
+epoch 110: loss=0.00155 |grad|=1.70e-02 ice mse=0.00013 P=-17 bar (xx/yy/zz 147/111/-309) [target -2.1] | liq mse=0.00141 P=-43 bar [target 7.8] [162.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 578.6 (540.0) -> resample False | liq ESS 559.9 (540.0) -> resample False
+epoch 111: loss=0.00155 |grad|=1.30e-02 ice mse=0.00012 P=-14 bar (xx/yy/zz 152/112/-306) [target -2.1] | liq mse=0.00141 P=-48 bar [target 7.8] [162.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 575.5 (540.0) -> resample False | liq ESS 567.1 (540.0) -> resample False
+epoch 112: loss=0.00155 |grad|=9.84e-03 ice mse=0.00012 P=-5 bar (xx/yy/zz 162/119/-297) [target -2.1] | liq mse=0.00141 P=-52 bar [target 7.8] [163.3 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 570.9 (540.0) -> resample False | liq ESS 572.3 (540.0) -> resample False
+epoch 113: loss=0.00154 |grad|=1.11e-02 ice mse=0.00012 P=6 bar (xx/yy/zz 175/128/-286) [target -2.1] | liq mse=0.00140 P=-53 bar [target 7.8] [163.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 566.4 (540.0) -> resample False | liq ESS 574.7 (540.0) -> resample False
+epoch 114: loss=0.00154 |grad|=1.48e-02 ice mse=0.00012 P=17 bar (xx/yy/zz 187/138/-274) [target -2.1] | liq mse=0.00140 P=-54 bar [target 7.8] [163.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 562.2 (540.0) -> resample False | liq ESS 575.0 (540.0) -> resample False
+epoch 115: loss=0.00154 |grad|=1.86e-02 ice mse=0.00012 P=25 bar (xx/yy/zz 196/146/-266) [target -2.1] | liq mse=0.00140 P=-53 bar [target 7.8] [164.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 561.0 (540.0) -> resample False | liq ESS 574.4 (540.0) -> resample False
+epoch 116: loss=0.00154 |grad|=2.04e-02 ice mse=0.00012 P=32 bar (xx/yy/zz 203/153/-259) [target -2.1] | liq mse=0.00140 P=-52 bar [target 7.8] [164.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 561.6 (540.0) -> resample False | liq ESS 573.1 (540.0) -> resample False
+epoch 117: loss=0.00154 |grad|=2.01e-02 ice mse=0.00012 P=37 bar (xx/yy/zz 208/157/-255) [target -2.1] | liq mse=0.00140 P=-51 bar [target 7.8] [164.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 565.4 (540.0) -> resample False | liq ESS 571.2 (540.0) -> resample False
+epoch 118: loss=0.00154 |grad|=1.78e-02 ice mse=0.00012 P=39 bar (xx/yy/zz 209/160/-252) [target -2.1] | liq mse=0.00140 P=-50 bar [target 7.8] [165.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.3s mem_peak=3.41GB
+[Propagate] ice ESS 569.5 (540.0) -> resample False | liq ESS 569.0 (540.0) -> resample False
+epoch 119: loss=0.00153 |grad|=1.43e-02 ice mse=0.00012 P=38 bar (xx/yy/zz 208/159/-253) [target -2.1] | liq mse=0.00140 P=-49 bar [target 7.8] [165.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 573.9 (540.0) -> resample False | liq ESS 565.9 (540.0) -> resample False
+epoch 120: loss=0.00153 |grad|=1.08e-02 ice mse=0.00012 P=38 bar (xx/yy/zz 207/161/-253) [target -2.1] | liq mse=0.00140 P=-47 bar [target 7.8] [165.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 577.3 (540.0) -> resample False | liq ESS 562.5 (540.0) -> resample False
+epoch 121: loss=0.00153 |grad|=8.07e-03 ice mse=0.00012 P=36 bar (xx/yy/zz 203/161/-255) [target -2.1] | liq mse=0.00139 P=-45 bar [target 7.8] [166.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 580.0 (540.0) -> resample False | liq ESS 558.0 (540.0) -> resample False
+epoch 122: loss=0.00153 |grad|=7.20e-03 ice mse=0.00012 P=34 bar (xx/yy/zz 200/161/-258) [target -2.1] | liq mse=0.00139 P=-43 bar [target 7.8] [166.6 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 582.0 (540.0) -> resample False | liq ESS 553.7 (540.0) -> resample False
+epoch 123: loss=0.00153 |grad|=8.78e-03 ice mse=0.00012 P=33 bar (xx/yy/zz 199/159/-258) [target -2.1] | liq mse=0.00139 P=-41 bar [target 7.8] [166.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 583.1 (540.0) -> resample False | liq ESS 550.3 (540.0) -> resample False
+epoch 124: loss=0.00153 |grad|=1.05e-02 ice mse=0.00012 P=35 bar (xx/yy/zz 199/162/-255) [target -2.1] | liq mse=0.00139 P=-36 bar [target 7.8] [167.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 583.6 (540.0) -> resample False | liq ESS 547.5 (540.0) -> resample False
+epoch 125: loss=0.00153 |grad|=1.14e-02 ice mse=0.00012 P=39 bar (xx/yy/zz 204/166/-252) [target -2.1] | liq mse=0.00139 P=-34 bar [target 7.8] [167.5 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 583.8 (540.0) -> resample False | liq ESS 545.4 (540.0) -> resample False
+epoch 126: loss=0.00153 |grad|=1.20e-02 ice mse=0.00012 P=44 bar (xx/yy/zz 207/171/-246) [target -2.1] | liq mse=0.00139 P=-31 bar [target 7.8] [167.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 583.5 (540.0) -> resample False | liq ESS 543.6 (540.0) -> resample False
+epoch 127: loss=0.00152 |grad|=1.17e-02 ice mse=0.00012 P=50 bar (xx/yy/zz 212/177/-240) [target -2.1] | liq mse=0.00139 P=-27 bar [target 7.8] [168.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 583.2 (540.0) -> resample False | liq ESS 542.5 (540.0) -> resample False
+epoch 128: loss=0.00152 |grad|=1.04e-02 ice mse=0.00012 P=56 bar (xx/yy/zz 219/182/-233) [target -2.1] | liq mse=0.00139 P=-24 bar [target 7.8] [168.5 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 582.6 (540.0) -> resample False | liq ESS 541.6 (540.0) -> resample False
+epoch 129: loss=0.00152 |grad|=9.17e-03 ice mse=0.00012 P=63 bar (xx/yy/zz 226/188/-225) [target -2.1] | liq mse=0.00139 P=-21 bar [target 7.8] [168.9 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.3s mem_peak=3.41GB
+[Propagate] ice ESS 581.4 (540.0) -> resample False | liq ESS 540.3 (540.0) -> resample False
+epoch 130: loss=0.00152 |grad|=7.77e-03 ice mse=0.00011 P=70 bar (xx/yy/zz 232/194/-218) [target -2.1] | liq mse=0.00139 P=-19 bar [target 7.8] [169.2 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.8s mem_peak=3.41GB
+[Propagate] ice ESS 579.9 (540.0) -> resample False | liq ESS 538.8 (540.0) -> resample True, ice-like 0.018
+epoch 131: loss=0.00150 |grad|=9.92e-03 ice mse=0.00011 P=77 bar (xx/yy/zz 240/201/-210) [target -2.1] | liq mse=0.00137 P=-19 bar [target 7.8] [170.4 min]
+  [timing] ice_ess+sample=0.8s liq_ess+sample=52.6s loss+grad=17.4s epoch=71.5s mem_peak=3.41GB
+[Propagate] ice ESS 578.5 (540.0) -> resample False | liq ESS 599.7 (540.0) -> resample False
+epoch 132: loss=0.00150 |grad|=8.78e-03 ice mse=0.00011 P=84 bar (xx/yy/zz 248/208/-203) [target -2.1] | liq mse=0.00137 P=-15 bar [target 7.8] [170.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 576.0 (540.0) -> resample False | liq ESS 599.1 (540.0) -> resample False
+epoch 133: loss=0.00150 |grad|=7.97e-03 ice mse=0.00011 P=92 bar (xx/yy/zz 255/215/-195) [target -2.1] | liq mse=0.00137 P=-10 bar [target 7.8] [171.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 574.1 (540.0) -> resample False | liq ESS 598.3 (540.0) -> resample False
+epoch 134: loss=0.00150 |grad|=8.02e-03 ice mse=0.00011 P=97 bar (xx/yy/zz 261/220/-189) [target -2.1] | liq mse=0.00137 P=-5 bar [target 7.8] [171.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 571.4 (540.0) -> resample False | liq ESS 597.2 (540.0) -> resample False
+epoch 135: loss=0.00150 |grad|=8.79e-03 ice mse=0.00011 P=102 bar (xx/yy/zz 266/225/-185) [target -2.1] | liq mse=0.00137 P=-2 bar [target 7.8] [171.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 569.6 (540.0) -> resample False | liq ESS 596.4 (540.0) -> resample False
+epoch 136: loss=0.00150 |grad|=9.37e-03 ice mse=0.00011 P=105 bar (xx/yy/zz 270/227/-181) [target -2.1] | liq mse=0.00137 P=2 bar [target 7.8] [172.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 568.0 (540.0) -> resample False | liq ESS 595.4 (540.0) -> resample False
+epoch 137: loss=0.00150 |grad|=9.71e-03 ice mse=0.00011 P=108 bar (xx/yy/zz 273/229/-179) [target -2.1] | liq mse=0.00137 P=6 bar [target 7.8] [172.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 567.8 (540.0) -> resample False | liq ESS 594.6 (540.0) -> resample False
+epoch 138: loss=0.00149 |grad|=9.03e-03 ice mse=0.00011 P=108 bar (xx/yy/zz 273/230/-179) [target -2.1] | liq mse=0.00136 P=9 bar [target 7.8] [172.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 567.0 (540.0) -> resample False | liq ESS 593.8 (540.0) -> resample False
+epoch 139: loss=0.00149 |grad|=8.73e-03 ice mse=0.00011 P=108 bar (xx/yy/zz 272/229/-178) [target -2.1] | liq mse=0.00136 P=12 bar [target 7.8] [173.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 566.6 (540.0) -> resample False | liq ESS 593.3 (540.0) -> resample False
+epoch 140: loss=0.00149 |grad|=8.19e-03 ice mse=0.00011 P=106 bar (xx/yy/zz 270/227/-179) [target -2.1] | liq mse=0.00136 P=13 bar [target 7.8] [173.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 567.0 (540.0) -> resample False | liq ESS 592.8 (540.0) -> resample False
+epoch 141: loss=0.00149 |grad|=7.45e-03 ice mse=0.00011 P=103 bar (xx/yy/zz 267/226/-183) [target -2.1] | liq mse=0.00136 P=14 bar [target 7.8] [173.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 566.6 (540.0) -> resample False | liq ESS 592.5 (540.0) -> resample False
+epoch 142: loss=0.00149 |grad|=6.81e-03 ice mse=0.00011 P=100 bar (xx/yy/zz 263/222/-186) [target -2.1] | liq mse=0.00136 P=13 bar [target 7.8] [174.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 567.1 (540.0) -> resample False | liq ESS 591.7 (540.0) -> resample False
+epoch 143: loss=0.00149 |grad|=6.37e-03 ice mse=0.00011 P=97 bar (xx/yy/zz 260/219/-188) [target -2.1] | liq mse=0.00136 P=13 bar [target 7.8] [174.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 567.6 (540.0) -> resample False | liq ESS 591.1 (540.0) -> resample False
+epoch 144: loss=0.00149 |grad|=6.07e-03 ice mse=0.00011 P=92 bar (xx/yy/zz 255/215/-193) [target -2.1] | liq mse=0.00136 P=12 bar [target 7.8] [174.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 567.2 (540.0) -> resample False | liq ESS 590.4 (540.0) -> resample False
+epoch 145: loss=0.00149 |grad|=6.11e-03 ice mse=0.00011 P=89 bar (xx/yy/zz 251/211/-196) [target -2.1] | liq mse=0.00135 P=12 bar [target 7.8] [175.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 567.0 (540.0) -> resample False | liq ESS 589.3 (540.0) -> resample False
+epoch 146: loss=0.00148 |grad|=6.26e-03 ice mse=0.00011 P=87 bar (xx/yy/zz 250/208/-198) [target -2.1] | liq mse=0.00135 P=12 bar [target 7.8] [175.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 566.4 (540.0) -> resample False | liq ESS 588.1 (540.0) -> resample False
+epoch 147: loss=0.00148 |grad|=6.37e-03 ice mse=0.00011 P=84 bar (xx/yy/zz 247/206/-200) [target -2.1] | liq mse=0.00135 P=12 bar [target 7.8] [175.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 566.0 (540.0) -> resample False | liq ESS 586.9 (540.0) -> resample False
+epoch 148: loss=0.00148 |grad|=6.42e-03 ice mse=0.00011 P=84 bar (xx/yy/zz 246/207/-202) [target -2.1] | liq mse=0.00135 P=12 bar [target 7.8] [176.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 565.3 (540.0) -> resample False | liq ESS 585.5 (540.0) -> resample False
+epoch 149: loss=0.00148 |grad|=6.35e-03 ice mse=0.00011 P=83 bar (xx/yy/zz 247/206/-204) [target -2.1] | liq mse=0.00135 P=12 bar [target 7.8] [176.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 565.0 (540.0) -> resample False | liq ESS 583.9 (540.0) -> resample False
+epoch 150: loss=0.00148 |grad|=6.15e-03 ice mse=0.00012 P=83 bar (xx/yy/zz 247/205/-204) [target -2.1] | liq mse=0.00135 P=11 bar [target 7.8] [176.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 565.0 (540.0) -> resample False | liq ESS 582.4 (540.0) -> resample False
+epoch 151: loss=0.00148 |grad|=5.99e-03 ice mse=0.00012 P=82 bar (xx/yy/zz 246/204/-204) [target -2.1] | liq mse=0.00135 P=10 bar [target 7.8] [176.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 564.5 (540.0) -> resample False | liq ESS 580.7 (540.0) -> resample False
+epoch 152: loss=0.00148 |grad|=5.87e-03 ice mse=0.00012 P=82 bar (xx/yy/zz 246/204/-204) [target -2.1] | liq mse=0.00134 P=10 bar [target 7.8] [177.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 564.0 (540.0) -> resample False | liq ESS 578.9 (540.0) -> resample False
+epoch 153: loss=0.00148 |grad|=5.65e-03 ice mse=0.00012 P=81 bar (xx/yy/zz 246/204/-205) [target -2.1] | liq mse=0.00134 P=9 bar [target 7.8] [177.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 563.2 (540.0) -> resample False | liq ESS 577.4 (540.0) -> resample False
+epoch 154: loss=0.00148 |grad|=5.50e-03 ice mse=0.00012 P=81 bar (xx/yy/zz 245/203/-205) [target -2.1] | liq mse=0.00134 P=8 bar [target 7.8] [177.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 562.4 (540.0) -> resample False | liq ESS 575.9 (540.0) -> resample False
+epoch 155: loss=0.00147 |grad|=5.52e-03 ice mse=0.00012 P=81 bar (xx/yy/zz 245/203/-206) [target -2.1] | liq mse=0.00134 P=8 bar [target 7.8] [178.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 561.3 (540.0) -> resample False | liq ESS 573.4 (540.0) -> resample False
+epoch 156: loss=0.00147 |grad|=5.67e-03 ice mse=0.00012 P=81 bar (xx/yy/zz 245/202/-205) [target -2.1] | liq mse=0.00134 P=9 bar [target 7.8] [178.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 560.4 (540.0) -> resample False | liq ESS 571.5 (540.0) -> resample False
+epoch 157: loss=0.00147 |grad|=5.81e-03 ice mse=0.00011 P=81 bar (xx/yy/zz 245/202/-205) [target -2.1] | liq mse=0.00134 P=8 bar [target 7.8] [178.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 560.1 (540.0) -> resample False | liq ESS 570.0 (540.0) -> resample False
+epoch 158: loss=0.00147 |grad|=6.01e-03 ice mse=0.00011 P=80 bar (xx/yy/zz 245/201/-205) [target -2.1] | liq mse=0.00134 P=7 bar [target 7.8] [179.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.2 (540.0) -> resample False | liq ESS 568.0 (540.0) -> resample False
+epoch 159: loss=0.00147 |grad|=6.18e-03 ice mse=0.00012 P=79 bar (xx/yy/zz 245/198/-206) [target -2.1] | liq mse=0.00134 P=7 bar [target 7.8] [179.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 559.2 (540.0) -> resample False | liq ESS 566.5 (540.0) -> resample False
+epoch 160: loss=0.00147 |grad|=6.03e-03 ice mse=0.00012 P=78 bar (xx/yy/zz 244/198/-207) [target -2.1] | liq mse=0.00134 P=7 bar [target 7.8] [179.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.0 (540.0) -> resample False | liq ESS 565.0 (540.0) -> resample False
+epoch 161: loss=0.00147 |grad|=6.17e-03 ice mse=0.00012 P=76 bar (xx/yy/zz 242/195/-210) [target -2.1] | liq mse=0.00134 P=6 bar [target 7.8] [180.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.2 (540.0) -> resample False | liq ESS 563.2 (540.0) -> resample False
+epoch 162: loss=0.00147 |grad|=6.08e-03 ice mse=0.00011 P=75 bar (xx/yy/zz 241/195/-211) [target -2.1] | liq mse=0.00134 P=4 bar [target 7.8] [180.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.0 (540.0) -> resample False | liq ESS 561.8 (540.0) -> resample False
+epoch 163: loss=0.00147 |grad|=5.92e-03 ice mse=0.00012 P=73 bar (xx/yy/zz 239/192/-213) [target -2.1] | liq mse=0.00134 P=3 bar [target 7.8] [180.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 559.2 (540.0) -> resample False | liq ESS 560.4 (540.0) -> resample False
+epoch 164: loss=0.00147 |grad|=5.97e-03 ice mse=0.00012 P=71 bar (xx/yy/zz 237/192/-215) [target -2.1] | liq mse=0.00133 P=2 bar [target 7.8] [181.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.8 (540.0) -> resample False | liq ESS 558.1 (540.0) -> resample False
+epoch 165: loss=0.00147 |grad|=5.79e-03 ice mse=0.00012 P=71 bar (xx/yy/zz 236/191/-216) [target -2.1] | liq mse=0.00133 P=2 bar [target 7.8] [181.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.1 (540.0) -> resample False | liq ESS 556.5 (540.0) -> resample False
+epoch 166: loss=0.00146 |grad|=5.74e-03 ice mse=0.00011 P=70 bar (xx/yy/zz 237/191/-216) [target -2.1] | liq mse=0.00133 P=1 bar [target 7.8] [181.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.8 (540.0) -> resample False | liq ESS 554.9 (540.0) -> resample False
+epoch 167: loss=0.00146 |grad|=5.67e-03 ice mse=0.00011 P=70 bar (xx/yy/zz 236/191/-216) [target -2.1] | liq mse=0.00133 P=1 bar [target 7.8] [182.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.7 (540.0) -> resample False | liq ESS 553.5 (540.0) -> resample False
+epoch 168: loss=0.00146 |grad|=5.58e-03 ice mse=0.00011 P=69 bar (xx/yy/zz 235/190/-218) [target -2.1] | liq mse=0.00133 P=1 bar [target 7.8] [182.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.9 (540.0) -> resample False | liq ESS 551.7 (540.0) -> resample False
+epoch 169: loss=0.00146 |grad|=5.53e-03 ice mse=0.00011 P=68 bar (xx/yy/zz 234/189/-220) [target -2.1] | liq mse=0.00133 P=0 bar [target 7.8] [182.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.8 (540.0) -> resample False | liq ESS 550.5 (540.0) -> resample False
+epoch 170: loss=0.00146 |grad|=5.56e-03 ice mse=0.00011 P=67 bar (xx/yy/zz 233/188/-222) [target -2.1] | liq mse=0.00133 P=-0 bar [target 7.8] [183.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.9 (540.0) -> resample False | liq ESS 548.8 (540.0) -> resample False
+epoch 171: loss=0.00146 |grad|=5.56e-03 ice mse=0.00011 P=66 bar (xx/yy/zz 232/187/-222) [target -2.1] | liq mse=0.00133 P=-0 bar [target 7.8] [183.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.1 (540.0) -> resample False | liq ESS 547.6 (540.0) -> resample False
+epoch 172: loss=0.00146 |grad|=5.60e-03 ice mse=0.00011 P=65 bar (xx/yy/zz 231/186/-223) [target -2.1] | liq mse=0.00133 P=-1 bar [target 7.8] [183.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.7 (540.0) -> resample False | liq ESS 546.5 (540.0) -> resample False
+epoch 173: loss=0.00146 |grad|=5.57e-03 ice mse=0.00011 P=64 bar (xx/yy/zz 230/186/-224) [target -2.1] | liq mse=0.00133 P=-2 bar [target 7.8] [184.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 559.2 (540.0) -> resample False | liq ESS 544.7 (540.0) -> resample False
+epoch 174: loss=0.00146 |grad|=5.55e-03 ice mse=0.00011 P=64 bar (xx/yy/zz 231/186/-224) [target -2.1] | liq mse=0.00133 P=-2 bar [target 7.8] [184.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.8 (540.0) -> resample False | liq ESS 543.4 (540.0) -> resample False
+epoch 175: loss=0.00146 |grad|=5.63e-03 ice mse=0.00011 P=64 bar (xx/yy/zz 230/185/-224) [target -2.1] | liq mse=0.00133 P=-2 bar [target 7.8] [184.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 558.7 (540.0) -> resample False | liq ESS 541.4 (540.0) -> resample False
+epoch 176: loss=0.00146 |grad|=5.66e-03 ice mse=0.00011 P=64 bar (xx/yy/zz 231/185/-224) [target -2.1] | liq mse=0.00133 P=-1 bar [target 7.8] [185.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.4s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 558.2 (540.0) -> resample False | liq ESS 539.6 (540.0) -> resample True, ice-like 0.018
+epoch 177: loss=0.00157 |grad|=1.55e-02 ice mse=0.00011 P=64 bar (xx/yy/zz 230/185/-224) [target -2.1] | liq mse=0.00144 P=-41 bar [target 7.8] [186.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=53.5s loss+grad=17.5s epoch=72.4s mem_peak=3.41GB
+[Propagate] ice ESS 557.6 (540.0) -> resample False | liq ESS 599.9 (540.0) -> resample False
+epoch 178: loss=0.00157 |grad|=1.52e-02 ice mse=0.00011 P=64 bar (xx/yy/zz 230/185/-224) [target -2.1] | liq mse=0.00144 P=-41 bar [target 7.8] [186.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 556.8 (540.0) -> resample False | liq ESS 599.7 (540.0) -> resample False
+epoch 179: loss=0.00157 |grad|=1.47e-02 ice mse=0.00011 P=65 bar (xx/yy/zz 231/186/-222) [target -2.1] | liq mse=0.00144 P=-39 bar [target 7.8] [187.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 555.7 (540.0) -> resample False | liq ESS 599.5 (540.0) -> resample False
+epoch 180: loss=0.00157 |grad|=1.41e-02 ice mse=0.00011 P=66 bar (xx/yy/zz 233/187/-221) [target -2.1] | liq mse=0.00143 P=-37 bar [target 7.8] [187.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 554.2 (540.0) -> resample False | liq ESS 599.2 (540.0) -> resample False
+epoch 181: loss=0.00156 |grad|=1.36e-02 ice mse=0.00011 P=67 bar (xx/yy/zz 235/188/-221) [target -2.1] | liq mse=0.00143 P=-34 bar [target 7.8] [187.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 552.3 (540.0) -> resample False | liq ESS 598.8 (540.0) -> resample False
+epoch 182: loss=0.00156 |grad|=1.29e-02 ice mse=0.00011 P=69 bar (xx/yy/zz 236/189/-218) [target -2.1] | liq mse=0.00143 P=-32 bar [target 7.8] [188.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 550.2 (540.0) -> resample False | liq ESS 598.1 (540.0) -> resample False
+epoch 183: loss=0.00156 |grad|=1.21e-02 ice mse=0.00011 P=72 bar (xx/yy/zz 239/192/-216) [target -2.1] | liq mse=0.00143 P=-28 bar [target 7.8] [188.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 548.1 (540.0) -> resample False | liq ESS 597.4 (540.0) -> resample False
+epoch 184: loss=0.00156 |grad|=1.15e-02 ice mse=0.00011 P=73 bar (xx/yy/zz 241/193/-213) [target -2.1] | liq mse=0.00143 P=-25 bar [target 7.8] [188.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 546.7 (540.0) -> resample False | liq ESS 596.4 (540.0) -> resample False
+epoch 185: loss=0.00156 |grad|=1.10e-02 ice mse=0.00011 P=75 bar (xx/yy/zz 243/195/-212) [target -2.1] | liq mse=0.00143 P=-23 bar [target 7.8] [189.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 544.8 (540.0) -> resample False | liq ESS 595.4 (540.0) -> resample False
+epoch 186: loss=0.00156 |grad|=1.04e-02 ice mse=0.00011 P=77 bar (xx/yy/zz 245/196/-209) [target -2.1] | liq mse=0.00143 P=-19 bar [target 7.8] [189.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 542.6 (540.0) -> resample False | liq ESS 594.2 (540.0) -> resample False
+epoch 187: loss=0.00156 |grad|=1.00e-02 ice mse=0.00011 P=79 bar (xx/yy/zz 246/197/-208) [target -2.1] | liq mse=0.00143 P=-15 bar [target 7.8] [189.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 541.2 (540.0) -> resample False | liq ESS 593.2 (540.0) -> resample False
+epoch 188: loss=0.00156 |grad|=9.64e-03 ice mse=0.00011 P=79 bar (xx/yy/zz 246/197/-207) [target -2.1] | liq mse=0.00143 P=-13 bar [target 7.8] [190.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 539.6 (540.0) -> resample True, ice-like 0.997 | liq ESS 591.8 (540.0) -> resample False
+epoch 189: loss=0.00159 |grad|=1.86e-02 ice mse=0.00014 P=90 bar (xx/yy/zz 247/224/-200) [target -2.1] | liq mse=0.00143 P=-9 bar [target 7.8] [191.1 min]
+  [timing] ice_ess+sample=48.4s liq_ess+sample=0.8s loss+grad=17.5s epoch=67.4s mem_peak=3.41GB
+[Propagate] ice ESS 599.9 (540.0) -> resample False | liq ESS 590.8 (540.0) -> resample False
+epoch 190: loss=0.00159 |grad|=1.81e-02 ice mse=0.00014 P=90 bar (xx/yy/zz 247/223/-200) [target -2.1] | liq mse=0.00143 P=-8 bar [target 7.8] [191.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 599.8 (540.0) -> resample False | liq ESS 590.0 (540.0) -> resample False
+epoch 191: loss=0.00158 |grad|=1.77e-02 ice mse=0.00014 P=89 bar (xx/yy/zz 246/222/-201) [target -2.1] | liq mse=0.00142 P=-5 bar [target 7.8] [191.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 599.7 (540.0) -> resample False | liq ESS 589.2 (540.0) -> resample False
+epoch 192: loss=0.00158 |grad|=1.67e-02 ice mse=0.00014 P=87 bar (xx/yy/zz 244/221/-203) [target -2.1] | liq mse=0.00142 P=-2 bar [target 7.8] [192.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 599.4 (540.0) -> resample False | liq ESS 588.7 (540.0) -> resample False
+epoch 193: loss=0.00158 |grad|=1.58e-02 ice mse=0.00014 P=86 bar (xx/yy/zz 243/219/-204) [target -2.1] | liq mse=0.00142 P=-1 bar [target 7.8] [192.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 599.2 (540.0) -> resample False | liq ESS 588.3 (540.0) -> resample False
+epoch 194: loss=0.00158 |grad|=1.50e-02 ice mse=0.00014 P=84 bar (xx/yy/zz 241/216/-206) [target -2.1] | liq mse=0.00142 P=0 bar [target 7.8] [192.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 598.7 (540.0) -> resample False | liq ESS 588.3 (540.0) -> resample False
+epoch 195: loss=0.00158 |grad|=1.39e-02 ice mse=0.00014 P=81 bar (xx/yy/zz 239/213/-209) [target -2.1] | liq mse=0.00142 P=1 bar [target 7.8] [193.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 598.1 (540.0) -> resample False | liq ESS 588.2 (540.0) -> resample False
+epoch 196: loss=0.00158 |grad|=1.27e-02 ice mse=0.00014 P=78 bar (xx/yy/zz 236/210/-212) [target -2.1] | liq mse=0.00142 P=2 bar [target 7.8] [193.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 597.5 (540.0) -> resample False | liq ESS 588.0 (540.0) -> resample False
+epoch 197: loss=0.00158 |grad|=1.18e-02 ice mse=0.00014 P=75 bar (xx/yy/zz 233/207/-215) [target -2.1] | liq mse=0.00142 P=2 bar [target 7.8] [193.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.3s mem_peak=3.41GB
+[Propagate] ice ESS 597.0 (540.0) -> resample False | liq ESS 588.0 (540.0) -> resample False
+epoch 198: loss=0.00158 |grad|=1.11e-02 ice mse=0.00014 P=73 bar (xx/yy/zz 231/204/-218) [target -2.1] | liq mse=0.00142 P=2 bar [target 7.8] [194.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 596.1 (540.0) -> resample False | liq ESS 588.0 (540.0) -> resample False
+epoch 199: loss=0.00158 |grad|=1.03e-02 ice mse=0.00014 P=70 bar (xx/yy/zz 229/201/-221) [target -2.1] | liq mse=0.00142 P=2 bar [target 7.8] [194.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 595.3 (540.0) -> resample False | liq ESS 587.9 (540.0) -> resample False
+epoch 200: loss=0.00158 |grad|=9.61e-03 ice mse=0.00014 P=68 bar (xx/yy/zz 228/199/-223) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [194.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 594.5 (540.0) -> resample False | liq ESS 587.8 (540.0) -> resample False
+epoch 201: loss=0.00158 |grad|=9.00e-03 ice mse=0.00014 P=66 bar (xx/yy/zz 226/197/-224) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [195.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 593.3 (540.0) -> resample False | liq ESS 587.7 (540.0) -> resample False
+epoch 202: loss=0.00157 |grad|=8.38e-03 ice mse=0.00014 P=65 bar (xx/yy/zz 225/195/-225) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [195.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 592.4 (540.0) -> resample False | liq ESS 587.6 (540.0) -> resample False
+epoch 203: loss=0.00157 |grad|=8.09e-03 ice mse=0.00014 P=63 bar (xx/yy/zz 223/193/-226) [target -2.1] | liq mse=0.00142 P=4 bar [target 7.8] [195.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 591.7 (540.0) -> resample False | liq ESS 587.5 (540.0) -> resample False
+epoch 204: loss=0.00157 |grad|=7.89e-03 ice mse=0.00014 P=62 bar (xx/yy/zz 222/192/-227) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [196.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 590.8 (540.0) -> resample False | liq ESS 587.3 (540.0) -> resample False
+epoch 205: loss=0.00157 |grad|=7.63e-03 ice mse=0.00014 P=62 bar (xx/yy/zz 222/191/-228) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [196.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 590.0 (540.0) -> resample False | liq ESS 587.1 (540.0) -> resample False
+epoch 206: loss=0.00157 |grad|=7.50e-03 ice mse=0.00014 P=61 bar (xx/yy/zz 222/191/-229) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [196.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 589.3 (540.0) -> resample False | liq ESS 586.8 (540.0) -> resample False
+epoch 207: loss=0.00157 |grad|=7.39e-03 ice mse=0.00014 P=61 bar (xx/yy/zz 222/190/-229) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [197.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 588.7 (540.0) -> resample False | liq ESS 586.6 (540.0) -> resample False
+epoch 208: loss=0.00157 |grad|=7.30e-03 ice mse=0.00014 P=62 bar (xx/yy/zz 223/191/-228) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [197.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 588.3 (540.0) -> resample False | liq ESS 586.5 (540.0) -> resample False
+epoch 209: loss=0.00157 |grad|=7.25e-03 ice mse=0.00014 P=62 bar (xx/yy/zz 223/191/-228) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [197.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 587.7 (540.0) -> resample False | liq ESS 586.1 (540.0) -> resample False
+epoch 210: loss=0.00157 |grad|=7.15e-03 ice mse=0.00014 P=62 bar (xx/yy/zz 223/191/-228) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [198.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 586.8 (540.0) -> resample False | liq ESS 585.6 (540.0) -> resample False
+epoch 211: loss=0.00157 |grad|=7.06e-03 ice mse=0.00013 P=64 bar (xx/yy/zz 225/193/-227) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [198.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 586.4 (540.0) -> resample False | liq ESS 585.5 (540.0) -> resample False
+epoch 212: loss=0.00157 |grad|=7.02e-03 ice mse=0.00013 P=65 bar (xx/yy/zz 226/194/-226) [target -2.1] | liq mse=0.00142 P=2 bar [target 7.8] [198.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 585.9 (540.0) -> resample False | liq ESS 584.8 (540.0) -> resample False
+epoch 213: loss=0.00157 |grad|=6.94e-03 ice mse=0.00013 P=65 bar (xx/yy/zz 227/195/-226) [target -2.1] | liq mse=0.00142 P=2 bar [target 7.8] [199.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 585.3 (540.0) -> resample False | liq ESS 584.4 (540.0) -> resample False
+epoch 214: loss=0.00157 |grad|=6.94e-03 ice mse=0.00013 P=67 bar (xx/yy/zz 229/196/-225) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [199.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 585.2 (540.0) -> resample False | liq ESS 583.8 (540.0) -> resample False
+epoch 215: loss=0.00157 |grad|=6.89e-03 ice mse=0.00013 P=68 bar (xx/yy/zz 230/197/-224) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [199.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 585.1 (540.0) -> resample False | liq ESS 583.2 (540.0) -> resample False
+epoch 216: loss=0.00157 |grad|=6.90e-03 ice mse=0.00013 P=68 bar (xx/yy/zz 230/198/-224) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [200.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 584.7 (540.0) -> resample False | liq ESS 582.7 (540.0) -> resample False
+epoch 217: loss=0.00157 |grad|=6.84e-03 ice mse=0.00013 P=69 bar (xx/yy/zz 230/198/-223) [target -2.1] | liq mse=0.00142 P=3 bar [target 7.8] [200.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 584.2 (540.0) -> resample False | liq ESS 582.1 (540.0) -> resample False
+epoch 218: loss=0.00156 |grad|=6.87e-03 ice mse=0.00013 P=70 bar (xx/yy/zz 232/200/-222) [target -2.1] | liq mse=0.00142 P=4 bar [target 7.8] [200.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 584.1 (540.0) -> resample False | liq ESS 581.6 (540.0) -> resample False
+epoch 219: loss=0.00156 |grad|=6.89e-03 ice mse=0.00013 P=71 bar (xx/yy/zz 233/201/-221) [target -2.1] | liq mse=0.00142 P=4 bar [target 7.8] [201.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 583.8 (540.0) -> resample False | liq ESS 581.2 (540.0) -> resample False
+epoch 220: loss=0.00156 |grad|=6.93e-03 ice mse=0.00013 P=72 bar (xx/yy/zz 234/202/-221) [target -2.1] | liq mse=0.00142 P=4 bar [target 7.8] [201.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 583.7 (540.0) -> resample False | liq ESS 580.6 (540.0) -> resample False
+epoch 221: loss=0.00156 |grad|=6.87e-03 ice mse=0.00013 P=72 bar (xx/yy/zz 234/202/-220) [target -2.1] | liq mse=0.00141 P=5 bar [target 7.8] [201.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.3s mem_peak=3.41GB
+[Propagate] ice ESS 583.3 (540.0) -> resample False | liq ESS 580.0 (540.0) -> resample False
+epoch 222: loss=0.00156 |grad|=6.88e-03 ice mse=0.00013 P=73 bar (xx/yy/zz 234/203/-219) [target -2.1] | liq mse=0.00141 P=5 bar [target 7.8] [202.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 583.2 (540.0) -> resample False | liq ESS 579.5 (540.0) -> resample False
+epoch 223: loss=0.00156 |grad|=6.93e-03 ice mse=0.00013 P=73 bar (xx/yy/zz 234/204/-219) [target -2.1] | liq mse=0.00141 P=6 bar [target 7.8] [202.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 583.0 (540.0) -> resample False | liq ESS 578.9 (540.0) -> resample False
+epoch 224: loss=0.00156 |grad|=6.98e-03 ice mse=0.00013 P=74 bar (xx/yy/zz 235/204/-218) [target -2.1] | liq mse=0.00141 P=6 bar [target 7.8] [202.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 582.7 (540.0) -> resample False | liq ESS 578.4 (540.0) -> resample False
+epoch 225: loss=0.00156 |grad|=6.99e-03 ice mse=0.00013 P=74 bar (xx/yy/zz 235/205/-218) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [202.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 582.4 (540.0) -> resample False | liq ESS 577.8 (540.0) -> resample False
+epoch 226: loss=0.00156 |grad|=7.00e-03 ice mse=0.00013 P=74 bar (xx/yy/zz 235/204/-218) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [203.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 582.0 (540.0) -> resample False | liq ESS 577.3 (540.0) -> resample False
+epoch 227: loss=0.00156 |grad|=7.01e-03 ice mse=0.00013 P=73 bar (xx/yy/zz 234/204/-219) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [203.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 581.7 (540.0) -> resample False | liq ESS 576.8 (540.0) -> resample False
+epoch 228: loss=0.00156 |grad|=7.02e-03 ice mse=0.00013 P=73 bar (xx/yy/zz 234/204/-219) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [203.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 581.2 (540.0) -> resample False | liq ESS 576.4 (540.0) -> resample False
+epoch 229: loss=0.00156 |grad|=7.02e-03 ice mse=0.00013 P=73 bar (xx/yy/zz 233/204/-219) [target -2.1] | liq mse=0.00141 P=6 bar [target 7.8] [204.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 580.8 (540.0) -> resample False | liq ESS 576.1 (540.0) -> resample False
+epoch 230: loss=0.00156 |grad|=6.98e-03 ice mse=0.00013 P=73 bar (xx/yy/zz 234/204/-219) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [204.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 580.6 (540.0) -> resample False | liq ESS 575.7 (540.0) -> resample False
+epoch 231: loss=0.00156 |grad|=6.96e-03 ice mse=0.00013 P=72 bar (xx/yy/zz 234/203/-220) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [204.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 580.2 (540.0) -> resample False | liq ESS 575.1 (540.0) -> resample False
+epoch 232: loss=0.00156 |grad|=6.86e-03 ice mse=0.00013 P=72 bar (xx/yy/zz 233/203/-220) [target -2.1] | liq mse=0.00141 P=7 bar [target 7.8] [205.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 579.9 (540.0) -> resample False | liq ESS 574.8 (540.0) -> resample False
+epoch 233: loss=0.00156 |grad|=6.90e-03 ice mse=0.00013 P=72 bar (xx/yy/zz 234/203/-221) [target -2.1] | liq mse=0.00141 P=8 bar [target 7.8] [205.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 579.7 (540.0) -> resample False | liq ESS 574.4 (540.0) -> resample False
+epoch 234: loss=0.00156 |grad|=6.88e-03 ice mse=0.00013 P=71 bar (xx/yy/zz 233/202/-221) [target -2.1] | liq mse=0.00141 P=8 bar [target 7.8] [205.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 579.4 (540.0) -> resample False | liq ESS 574.1 (540.0) -> resample False
+epoch 235: loss=0.00156 |grad|=6.80e-03 ice mse=0.00013 P=71 bar (xx/yy/zz 233/201/-222) [target -2.1] | liq mse=0.00141 P=8 bar [target 7.8] [206.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 579.1 (540.0) -> resample False | liq ESS 573.7 (540.0) -> resample False
+epoch 236: loss=0.00156 |grad|=6.81e-03 ice mse=0.00013 P=70 bar (xx/yy/zz 232/201/-223) [target -2.1] | liq mse=0.00141 P=8 bar [target 7.8] [206.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 578.7 (540.0) -> resample False | liq ESS 573.2 (540.0) -> resample False
+epoch 237: loss=0.00156 |grad|=6.80e-03 ice mse=0.00013 P=70 bar (xx/yy/zz 232/200/-223) [target -2.1] | liq mse=0.00141 P=8 bar [target 7.8] [206.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 578.3 (540.0) -> resample False | liq ESS 572.9 (540.0) -> resample False
+epoch 238: loss=0.00156 |grad|=6.81e-03 ice mse=0.00013 P=69 bar (xx/yy/zz 232/200/-223) [target -2.1] | liq mse=0.00141 P=9 bar [target 7.8] [207.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 578.3 (540.0) -> resample False | liq ESS 572.6 (540.0) -> resample False
+epoch 239: loss=0.00156 |grad|=6.81e-03 ice mse=0.00013 P=69 bar (xx/yy/zz 231/199/-224) [target -2.1] | liq mse=0.00141 P=9 bar [target 7.8] [207.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 578.0 (540.0) -> resample False | liq ESS 572.0 (540.0) -> resample False
+epoch 240: loss=0.00156 |grad|=6.78e-03 ice mse=0.00013 P=69 bar (xx/yy/zz 231/199/-224) [target -2.1] | liq mse=0.00141 P=9 bar [target 7.8] [207.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 577.9 (540.0) -> resample False | liq ESS 571.5 (540.0) -> resample False
+epoch 241: loss=0.00156 |grad|=6.79e-03 ice mse=0.00013 P=68 bar (xx/yy/zz 230/199/-224) [target -2.1] | liq mse=0.00141 P=9 bar [target 7.8] [208.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 577.6 (540.0) -> resample False | liq ESS 571.5 (540.0) -> resample False
+epoch 242: loss=0.00156 |grad|=6.78e-03 ice mse=0.00013 P=68 bar (xx/yy/zz 230/198/-225) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [208.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 577.6 (540.0) -> resample False | liq ESS 571.0 (540.0) -> resample False
+epoch 243: loss=0.00156 |grad|=6.71e-03 ice mse=0.00013 P=67 bar (xx/yy/zz 230/198/-226) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [208.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 577.3 (540.0) -> resample False | liq ESS 570.5 (540.0) -> resample False
+epoch 244: loss=0.00156 |grad|=6.80e-03 ice mse=0.00013 P=67 bar (xx/yy/zz 229/198/-226) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [209.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 577.1 (540.0) -> resample False | liq ESS 570.4 (540.0) -> resample False
+epoch 245: loss=0.00156 |grad|=6.83e-03 ice mse=0.00013 P=67 bar (xx/yy/zz 229/197/-226) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [209.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 576.9 (540.0) -> resample False | liq ESS 569.5 (540.0) -> resample False
+epoch 246: loss=0.00156 |grad|=6.86e-03 ice mse=0.00013 P=67 bar (xx/yy/zz 230/197/-226) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [209.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.4 (540.0) -> resample False | liq ESS 569.2 (540.0) -> resample False
+epoch 247: loss=0.00156 |grad|=6.82e-03 ice mse=0.00013 P=66 bar (xx/yy/zz 229/197/-227) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [210.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.4 (540.0) -> resample False | liq ESS 569.0 (540.0) -> resample False
+epoch 248: loss=0.00156 |grad|=6.80e-03 ice mse=0.00013 P=66 bar (xx/yy/zz 228/196/-226) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [210.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.3 (540.0) -> resample False | liq ESS 568.5 (540.0) -> resample False
+epoch 249: loss=0.00156 |grad|=6.72e-03 ice mse=0.00013 P=66 bar (xx/yy/zz 228/196/-226) [target -2.1] | liq mse=0.00141 P=10 bar [target 7.8] [210.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.4 (540.0) -> resample False | liq ESS 568.2 (540.0) -> resample False
+epoch 250: loss=0.00156 |grad|=6.70e-03 ice mse=0.00013 P=66 bar (xx/yy/zz 227/196/-226) [target -2.1] | liq mse=0.00141 P=11 bar [target 7.8] [211.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.0 (540.0) -> resample False | liq ESS 567.8 (540.0) -> resample False
+epoch 251: loss=0.00156 |grad|=6.73e-03 ice mse=0.00013 P=65 bar (xx/yy/zz 227/195/-227) [target -2.1] | liq mse=0.00141 P=11 bar [target 7.8] [211.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.0 (540.0) -> resample False | liq ESS 567.5 (540.0) -> resample False
+epoch 252: loss=0.00155 |grad|=6.72e-03 ice mse=0.00013 P=65 bar (xx/yy/zz 226/195/-227) [target -2.1] | liq mse=0.00141 P=11 bar [target 7.8] [211.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.2 (540.0) -> resample False | liq ESS 566.9 (540.0) -> resample False
+epoch 253: loss=0.00155 |grad|=6.66e-03 ice mse=0.00013 P=64 bar (xx/yy/zz 226/194/-227) [target -2.1] | liq mse=0.00141 P=12 bar [target 7.8] [212.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 576.1 (540.0) -> resample False | liq ESS 566.6 (540.0) -> resample False
+epoch 254: loss=0.00155 |grad|=6.64e-03 ice mse=0.00013 P=64 bar (xx/yy/zz 225/194/-228) [target -2.1] | liq mse=0.00141 P=12 bar [target 7.8] [212.5 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.1 (540.0) -> resample False | liq ESS 566.4 (540.0) -> resample False
+epoch 255: loss=0.00155 |grad|=6.71e-03 ice mse=0.00013 P=64 bar (xx/yy/zz 225/193/-228) [target -2.1] | liq mse=0.00141 P=11 bar [target 7.8] [212.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 576.0 (540.0) -> resample False | liq ESS 566.2 (540.0) -> resample False
+epoch 256: loss=0.00155 |grad|=6.65e-03 ice mse=0.00013 P=64 bar (xx/yy/zz 225/193/-228) [target -2.1] | liq mse=0.00141 P=12 bar [target 7.8] [213.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.7 (540.0) -> resample False | liq ESS 566.0 (540.0) -> resample False
+epoch 257: loss=0.00155 |grad|=6.64e-03 ice mse=0.00013 P=64 bar (xx/yy/zz 225/193/-228) [target -2.1] | liq mse=0.00141 P=12 bar [target 7.8] [213.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 575.3 (540.0) -> resample False | liq ESS 565.8 (540.0) -> resample False
+epoch 258: loss=0.00155 |grad|=6.67e-03 ice mse=0.00013 P=63 bar (xx/yy/zz 225/193/-228) [target -2.1] | liq mse=0.00141 P=13 bar [target 7.8] [213.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.4 (540.0) -> resample False | liq ESS 565.6 (540.0) -> resample False
+epoch 259: loss=0.00155 |grad|=6.64e-03 ice mse=0.00013 P=63 bar (xx/yy/zz 226/192/-228) [target -2.1] | liq mse=0.00141 P=13 bar [target 7.8] [214.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.5 (540.0) -> resample False | liq ESS 565.0 (540.0) -> resample False
+epoch 260: loss=0.00155 |grad|=6.59e-03 ice mse=0.00013 P=63 bar (xx/yy/zz 225/192/-227) [target -2.1] | liq mse=0.00141 P=13 bar [target 7.8] [214.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.4 (540.0) -> resample False | liq ESS 564.5 (540.0) -> resample False
+epoch 261: loss=0.00155 |grad|=6.53e-03 ice mse=0.00013 P=63 bar (xx/yy/zz 225/192/-227) [target -2.1] | liq mse=0.00141 P=13 bar [target 7.8] [214.8 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.4 (540.0) -> resample False | liq ESS 564.2 (540.0) -> resample False
+epoch 262: loss=0.00155 |grad|=6.53e-03 ice mse=0.00013 P=63 bar (xx/yy/zz 225/192/-228) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [215.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.4 (540.0) -> resample False | liq ESS 564.0 (540.0) -> resample False
+epoch 263: loss=0.00155 |grad|=6.53e-03 ice mse=0.00013 P=63 bar (xx/yy/zz 225/192/-228) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [215.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.4 (540.0) -> resample False | liq ESS 563.7 (540.0) -> resample False
+epoch 264: loss=0.00155 |grad|=6.48e-03 ice mse=0.00013 P=63 bar (xx/yy/zz 225/192/-229) [target -2.1] | liq mse=0.00141 P=13 bar [target 7.8] [215.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 575.2 (540.0) -> resample False | liq ESS 563.3 (540.0) -> resample False
+epoch 265: loss=0.00155 |grad|=6.50e-03 ice mse=0.00013 P=62 bar (xx/yy/zz 224/192/-229) [target -2.1] | liq mse=0.00141 P=13 bar [target 7.8] [216.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.9 (540.0) -> resample False | liq ESS 563.1 (540.0) -> resample False
+epoch 266: loss=0.00155 |grad|=6.55e-03 ice mse=0.00013 P=62 bar (xx/yy/zz 224/191/-229) [target -2.1] | liq mse=0.00141 P=13 bar [target 7.8] [216.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.8 (540.0) -> resample False | liq ESS 562.9 (540.0) -> resample False
+epoch 267: loss=0.00155 |grad|=6.54e-03 ice mse=0.00013 P=62 bar (xx/yy/zz 223/191/-229) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [216.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.7 (540.0) -> resample False | liq ESS 562.9 (540.0) -> resample False
+epoch 268: loss=0.00155 |grad|=6.59e-03 ice mse=0.00013 P=62 bar (xx/yy/zz 223/191/-229) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [217.1 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 574.5 (540.0) -> resample False | liq ESS 562.6 (540.0) -> resample False
+epoch 269: loss=0.00155 |grad|=6.49e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 223/190/-229) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [217.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.5 (540.0) -> resample False | liq ESS 562.6 (540.0) -> resample False
+epoch 270: loss=0.00155 |grad|=6.58e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 223/190/-229) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [217.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.5 (540.0) -> resample False | liq ESS 562.0 (540.0) -> resample False
+epoch 271: loss=0.00155 |grad|=6.53e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 223/190/-229) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [218.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.5 (540.0) -> resample False | liq ESS 561.8 (540.0) -> resample False
+epoch 272: loss=0.00155 |grad|=6.54e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 223/190/-229) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [218.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.3 (540.0) -> resample False | liq ESS 561.6 (540.0) -> resample False
+epoch 273: loss=0.00155 |grad|=6.45e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=14 bar [target 7.8] [218.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 574.3 (540.0) -> resample False | liq ESS 561.3 (540.0) -> resample False
+epoch 274: loss=0.00155 |grad|=6.48e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 222/189/-229) [target -2.1] | liq mse=0.00141 P=15 bar [target 7.8] [219.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.3 (540.0) -> resample False | liq ESS 561.0 (540.0) -> resample False
+epoch 275: loss=0.00155 |grad|=6.43e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=15 bar [target 7.8] [219.4 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.2 (540.0) -> resample False | liq ESS 560.8 (540.0) -> resample False
+epoch 276: loss=0.00155 |grad|=6.41e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=15 bar [target 7.8] [219.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 574.1 (540.0) -> resample False | liq ESS 560.5 (540.0) -> resample False
+epoch 277: loss=0.00155 |grad|=6.45e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=15 bar [target 7.8] [220.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 574.0 (540.0) -> resample False | liq ESS 560.1 (540.0) -> resample False
+epoch 278: loss=0.00155 |grad|=6.41e-03 ice mse=0.00013 P=61 bar (xx/yy/zz 222/190/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [220.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.9 (540.0) -> resample False | liq ESS 559.8 (540.0) -> resample False
+epoch 279: loss=0.00155 |grad|=6.42e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [220.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.9 (540.0) -> resample False | liq ESS 559.5 (540.0) -> resample False
+epoch 280: loss=0.00155 |grad|=6.39e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [221.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.2s mem_peak=3.41GB
+[Propagate] ice ESS 573.8 (540.0) -> resample False | liq ESS 559.0 (540.0) -> resample False
+epoch 281: loss=0.00155 |grad|=6.43e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [221.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.7 (540.0) -> resample False | liq ESS 558.7 (540.0) -> resample False
+epoch 282: loss=0.00155 |grad|=6.46e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [221.7 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 558.6 (540.0) -> resample False
+epoch 283: loss=0.00155 |grad|=6.43e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [222.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 558.4 (540.0) -> resample False
+epoch 284: loss=0.00155 |grad|=6.44e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [222.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 558.2 (540.0) -> resample False
+epoch 285: loss=0.00155 |grad|=6.41e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [222.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 558.2 (540.0) -> resample False
+epoch 286: loss=0.00155 |grad|=6.43e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-230) [target -2.1] | liq mse=0.00141 P=16 bar [target 7.8] [223.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.5 (540.0) -> resample False | liq ESS 558.0 (540.0) -> resample False
+epoch 287: loss=0.00155 |grad|=6.42e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 222/189/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [223.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.6s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 557.7 (540.0) -> resample False
+epoch 288: loss=0.00155 |grad|=6.41e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 221/189/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [223.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 557.2 (540.0) -> resample False
+epoch 289: loss=0.00155 |grad|=6.33e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 221/189/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [224.0 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.8 (540.0) -> resample False | liq ESS 557.0 (540.0) -> resample False
+epoch 290: loss=0.00155 |grad|=6.35e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 221/189/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [224.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.7 (540.0) -> resample False | liq ESS 556.9 (540.0) -> resample False
+epoch 291: loss=0.00155 |grad|=6.35e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 221/189/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [224.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 556.8 (540.0) -> resample False
+epoch 292: loss=0.00155 |grad|=6.39e-03 ice mse=0.00013 P=60 bar (xx/yy/zz 221/188/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [224.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=20.3s mem_peak=3.41GB
+[Propagate] ice ESS 573.6 (540.0) -> resample False | liq ESS 556.6 (540.0) -> resample False
+epoch 293: loss=0.00155 |grad|=6.43e-03 ice mse=0.00013 P=59 bar (xx/yy/zz 221/188/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [225.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.4 (540.0) -> resample False | liq ESS 556.6 (540.0) -> resample False
+epoch 294: loss=0.00155 |grad|=6.46e-03 ice mse=0.00013 P=59 bar (xx/yy/zz 221/188/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [225.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.4 (540.0) -> resample False | liq ESS 556.5 (540.0) -> resample False
+epoch 295: loss=0.00155 |grad|=6.41e-03 ice mse=0.00013 P=59 bar (xx/yy/zz 221/187/-231) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [225.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.2 (540.0) -> resample False | liq ESS 556.5 (540.0) -> resample False
+epoch 296: loss=0.00155 |grad|=6.37e-03 ice mse=0.00013 P=59 bar (xx/yy/zz 221/187/-232) [target -2.1] | liq mse=0.00141 P=17 bar [target 7.8] [226.3 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.3 (540.0) -> resample False | liq ESS 556.2 (540.0) -> resample False
+epoch 297: loss=0.00155 |grad|=6.36e-03 ice mse=0.00013 P=59 bar (xx/yy/zz 220/187/-231) [target -2.1] | liq mse=0.00140 P=17 bar [target 7.8] [226.6 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.3 (540.0) -> resample False | liq ESS 556.1 (540.0) -> resample False
+epoch 298: loss=0.00155 |grad|=6.31e-03 ice mse=0.00013 P=59 bar (xx/yy/zz 220/187/-232) [target -2.1] | liq mse=0.00140 P=17 bar [target 7.8] [226.9 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+[Propagate] ice ESS 573.2 (540.0) -> resample False | liq ESS 555.9 (540.0) -> resample False
+epoch 299: loss=0.00155 |grad|=6.36e-03 ice mse=0.00013 P=59 bar (xx/yy/zz 220/187/-232) [target -2.1] | liq mse=0.00140 P=17 bar [target 7.8] [227.2 min]
+  [timing] ice_ess+sample=0.7s liq_ess+sample=0.8s loss+grad=17.5s epoch=19.7s mem_peak=3.41GB
+DONE. Total training time: 3.79 h

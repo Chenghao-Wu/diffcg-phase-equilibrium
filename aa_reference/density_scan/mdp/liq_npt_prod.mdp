@@ -1,0 +1,39 @@
+; liquid NPT prod for the density scan: C-rescale, isotropic; physics identical to ice_ref (and the AA liquid runs)
+integrator               = md
+dt                       = 0.002
+nsteps                   = @NSTEPS@
+nstxout                  = 0
+nstvout                  = 0
+nstfout                  = 0
+nstxout-compressed       = 5000
+nstcalcenergy            = 100
+nstenergy                = 100
+nstlog                   = 50000
+; ---- reference physics: identical in every stage and to aa_reference/ liquid runs
+; (values that were GROMACS defaults there are written out explicitly here)
+cutoff-scheme            = Verlet
+verlet-buffer-tolerance  = 0.005
+pbc                      = xyz
+coulombtype              = PME
+rcoulomb                 = 0.9
+fourierspacing           = 0.12
+pme-order                = 4
+ewald-rtol               = 1e-5
+vdwtype                  = Cut-off
+vdw-modifier             = Potential-shift
+rvdw                     = 0.9
+DispCorr                 = EnerPres
+; rigid geometry: SETTLE + virtual M site from tip4pice.itp
+tcoupl                   = v-rescale
+tc-grps                  = System
+tau-t                    = 0.5
+ref-t                    = @REF_T@
+gen-vel                  = no
+ld-seed                  = @SEED@
+continuation             = yes
+pcoupl                   = C-rescale
+pcoupltype               = isotropic
+tau-p                    = 2.0
+ref-p                    = 1.0
+compressibility          = 4.5e-5
+refcoord-scaling         = com

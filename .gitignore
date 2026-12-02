@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+cg_model_m3md/output/**/params_epoch_*.pkl
+cg_model_m3md/output/**/eta_*.pkl
+cg_model_m3md/multistate/logs/
+cg_model_m3md/release/
+# LaTeX build files (keep .bbl: the manuscript package ships pre-generated bibliographies)
+*.aux
+*.log
+*.out
+*.blg
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+._*

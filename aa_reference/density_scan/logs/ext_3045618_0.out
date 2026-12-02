@@ -1,0 +1,61 @@
+                   :-) GROMACS - gmx convert-tpr, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/liq/T240
+Command line:
+  gmx_mpi convert-tpr -s npt.tpr -extend 20000 -o npt_ext.tpr
+
+Reading file npt.tpr, VERSION 2023.2 (single precision)
+Input file:
+  Run start step                                     0     
+  Run start time                                     0 ps  
+  Step to be made during run                   5000000     
+  Runtime for the run                            10000 ps  
+  Run end step                                 5000000     
+  Run end time                                   10000 ps  
+
+Extending remaining runtime by 20000 ps
+
+Output file:
+  Run start step                                     0     
+  Run start time                                     0 ps  
+  Step to be made during run                  15000000     
+  Runtime for the run                            30000 ps  
+  Run end step                                15000000     
+  Run end time                                   30000 ps  
+
+
+GROMACS reminds you: "Let's Unzip And Let's Unfold" (Red Hot Chili Peppers)
+
+                      :-) GROMACS - gmx mdrun, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/liq/T240
+Command line:
+  gmx_mpi mdrun -s npt_ext.tpr -cpi npt.cpt -deffnm npt_ext -noappend -ntomp 8
+
+Reading file npt_ext.tpr, VERSION 2023.2 (single precision)
+Changing nstlist from 10 to 40, rlist from 0.902 to 1
+
+Using 1 MPI process
+
+Non-default thread affinity set, disabling internal thread affinity
+
+Using 8 OpenMP threads 
+
+starting mdrun 'tip4pice liq'
+15000000 steps,  30000.0 ps (continuing from step 5000000,  10000.0 ps).
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:    30126.556     3765.820      800.0
+                         1h02:45
+                 (ns/day)    (hour/ns)
+Performance:      458.864        0.052
+
+GROMACS reminds you: "What Kind Of Guru are You, Anyway ?" (F. Zappa)
+
+[WARNING] yaksa: 1 leaked handle pool objects

@@ -1,0 +1,41 @@
+{
+ "n_molecules": 2048,
+ "box_nm": [
+  3.6139108669165974,
+  3.129738617762417,
+  5.88285812
+ ],
+ "density_g_cm3": 0.9207655864260974,
+ "d_OH_nm": [
+  0.09458329662260685,
+  0.09689685237405816
+ ],
+ "r_nn_OO_nm": [
+  0.27465067165654783,
+  0.2814477694827131
+ ],
+ "r_5th_OO_nm_min": 0.43423366811782094,
+ "ice_rules_ok": true,
+ "n_bonds": 4096,
+ "net_polarization_molecule_units": [
+  0.5375512563126481,
+  -1.1177653107456282,
+  -0.2303791098480937
+ ],
+ "cell_dipole_debye": [
+  1.3041333331466798,
+  -2.711769311785365,
+  -0.558914285630841
+ ],
+ "molecular_dipole_debye": 2.4260632224988044,
+ "cell_dipole_over_N_mu": 0.0006159770399208117,
+ "seed": 201,
+ "rep_genice_frame": [
+  4,
+  8,
+  4
+ ],
+ "command": "genice2 1h --rep 4 8 4 --seed 201 --depol strict --water tip4p --format gromacs",
+ "genice_inplane_ratio": 1.1551456938980569,
+ "orientation": "x || 2a, y || a*sqrt(3), z || c (basal interface normal = z)"
+}

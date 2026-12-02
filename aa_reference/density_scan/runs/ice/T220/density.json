@@ -1,0 +1,20 @@
+{
+ "phase": "ice",
+ "T": 220.0,
+ "length_ps": 10000.0,
+ "Density": 912.7309369104418,
+ "Density_se": 0.06475830321438793,
+ "Density_drift_first_last_block": -0.16006054979186501,
+ "Temperature": 220.09251798588028,
+ "Temperature_se": 0.06329353769867407,
+ "Temperature_drift_first_last_block": -0.12960594882125065,
+ "Pressure": 5.442529599228016,
+ "Pressure_se": 7.913406861110611,
+ "Pressure_drift_first_last_block": -31.573731674824685,
+ "Potential": -64320.44423291359,
+ "Potential_se": 2.4004273097890003,
+ "Potential_drift_first_last_block": -5.444858402835962,
+ "Volume": 33.562450506169874,
+ "Volume_se": 0.0023829749820488055,
+ "Volume_drift_first_last_block": 0.00586725506418162
+}

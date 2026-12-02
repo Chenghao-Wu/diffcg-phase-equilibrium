@@ -1,0 +1,7 @@
+#include "tip4pice.itp"
+
+[ system ]
+TIP4P/Ice 2048 molecules
+
+[ molecules ]
+SOL  2048

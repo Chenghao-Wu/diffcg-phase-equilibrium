@@ -1,0 +1,7 @@
+#include "tip4pice.itp"
+
+[ system ]
+TIP4P/Ice ice Ih, proton-disordered, 1024 molecules
+
+[ molecules ]
+SOL  1024

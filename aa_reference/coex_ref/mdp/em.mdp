@@ -1,0 +1,20 @@
+; energy minimisation
+integrator               = steep
+nsteps                   = 5000
+emtol                    = 100.0
+emstep                   = 0.01
+; ---- reference physics: identical in every stage and to aa_reference/ liquid runs
+; (values that were GROMACS defaults there are written out explicitly here)
+cutoff-scheme            = Verlet
+verlet-buffer-tolerance  = 0.005
+pbc                      = xyz
+coulombtype              = PME
+rcoulomb                 = 0.9
+fourierspacing           = 0.12
+pme-order                = 4
+ewald-rtol               = 1e-5
+vdwtype                  = Cut-off
+vdw-modifier             = Potential-shift
+rvdw                     = 0.9
+DispCorr                 = EnerPres
+; rigid geometry: SETTLE + virtual M site from tip4pice.itp

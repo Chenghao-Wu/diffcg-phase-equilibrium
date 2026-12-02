@@ -1,0 +1,37 @@
+; TIP4P/Ice water model, rigid 4-site (O LJ + 2 H charges + massless M site)
+; TIP4P/2005: Abascal & Vega, JCP 123, 234505 (2005)
+; TIP4P/Ice:  Abascal, Sanz, Fernandez & Vega, JCP 122, 234511 (2005)
+[ defaults ]
+; nbfunc  comb-rule  gen-pairs  fudgeLJ  fudgeQQ
+   1       2          no         1.0      1.0
+
+[ atomtypes ]
+; name     at.num  mass     charge  ptype  sigma     epsilon
+OWICE    8       15.9994  0.0     A      0.31668  0.8822
+HWICE    1       1.008    0.0     A      0.0       0.0
+MWICE    0       0.0      0.0     A      0.0       0.0
+
+[ moleculetype ]
+; name  nrexcl
+SOL     2
+
+[ atoms ]
+; nr  type     resnr  resid  atom  cgnr  charge      mass
+   1  OWICE  1      SOL    OW    1     0.0         15.9994
+   2  HWICE  1      SOL    HW1   1     0.5897    1.008
+   3  HWICE  1      SOL    HW2   1     0.5897    1.008
+   4  MWICE  1      SOL    MW    1     -1.1794    0.0
+
+[ settles ]
+; OW  funct  dOH      dHH
+   1  1      0.09572  0.15139
+
+[ virtual_sites3 ]
+; MW  OW  HW1  HW2  funct  a        b
+   4   1   2    3    1      0.134583  0.134583
+
+[ exclusions ]
+1 2 3 4
+2 1 3 4
+3 1 2 4
+4 1 2 3

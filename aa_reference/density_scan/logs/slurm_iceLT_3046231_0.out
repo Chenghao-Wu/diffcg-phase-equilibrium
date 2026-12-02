@@ -1,0 +1,234 @@
+task 0 -> ice T210 on cpu8358n14
+2026-10-12 16:48:50 ice T210 | start /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/ice_ref/configs/ice_ih_p0.gro | top /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/ice_ref/topol.top | host cpu8358n14 | job 3046232
+2026-10-12 16:48:50 GROMACS version:    2023.2 | ntomp 8 | nsteps eq/prod 1000000/5000000 | seeds 302106/302107
+                      :-) GROMACS - gmx grompp, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/ice/T210
+Command line:
+  gmx_mpi grompp -f em.mdp -c box.gro -p /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/ice_ref/topol.top -o em.tpr -maxwarn 0
+
+
+NOTE 1 [file em.mdp]:
+  You have set rlist larger than the interaction cut-off, but you also have
+  verlet-buffer-tolerance > 0. Will set rlist using
+  verlet-buffer-tolerance.
+
+Setting the LD random seed to 527562750
+
+Generated 6 of the 6 non-bonded parameter combinations
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Cleaning up constraints and constant bonded interactions with virtual sites
+Analysing residue names:
+There are:  1024      Water residues
+Number of degrees of freedom in T-Coupling group rest is 6141.00
+The integrator does not provide a ensemble temperature, there is no system ensemble temperature
+
+The largest distance between excluded atoms is 0.152 nm between atom 1854 and 1855
+Calculating fourier grid dimensions for X Y Z
+Using a fourier grid of 32x28x25, spacing 0.113 0.112 0.118
+
+Estimate for the relative computational load of the PME mesh part: 0.29
+
+This run will generate roughly 0 Mb of data
+
+There was 1 NOTE
+
+GROMACS reminds you: "Forget this world and all its troubles and, if possible, it's multitudinous Charlatans - everything, in short, but the Enchantress of Numbers" (Ada Lovelace)
+
+                      :-) GROMACS - gmx mdrun, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/ice/T210
+Command line:
+  gmx_mpi mdrun -deffnm em -ntomp 8
+
+Reading file em.tpr, VERSION 2023.2 (single precision)
+Using 1 MPI process
+
+Non-default thread affinity set, disabling internal thread affinity
+
+Using 8 OpenMP threads 
+
+
+Steepest Descents:
+   Tolerance (Fmax)   =  1.00000e+02
+   Number of steps    =         5000
+
+writing lowest energy coordinates.
+
+Steepest Descents converged to Fmax < 100 in 5 steps
+Potential Energy  = -7.1076180e+04
+Maximum force     =  8.9366547e+01 on atom 1121
+Norm of force     =  1.7185375e+01
+
+GROMACS reminds you: "What is a Unix or Linux sysadmin's favourite hangout place? Foo Bar." (Anonymous)
+
+[WARNING] yaksa: 1 leaked handle pool objects
+2026-10-12 16:48:51 EM done
+                      :-) GROMACS - gmx grompp, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/ice/T210
+Command line:
+  gmx_mpi grompp -f npt_eq.mdp -c em.gro -p /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/ice_ref/topol.top -o npt_eq.tpr -maxwarn 0
+
+
+NOTE 1 [file npt_eq.mdp]:
+  You have set rlist larger than the interaction cut-off, but you also have
+  verlet-buffer-tolerance > 0. Will set rlist using
+  verlet-buffer-tolerance.
+
+Generated 6 of the 6 non-bonded parameter combinations
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Velocities were taken from a Maxwell distribution at 210 K
+
+Cleaning up constraints and constant bonded interactions with virtual sites
+Analysing residue names:
+There are:  1024      Water residues
+Number of degrees of freedom in T-Coupling group System is 6141.00
+
+The largest distance between excluded atoms is 0.152 nm between atom 698 and 699
+
+Determining Verlet buffer for a tolerance of 0.005 kJ/mol/ps at 210 K
+
+Calculated rlist for 1x1 atom pair-list as 0.930 nm, buffer size 0.030 nm
+
+Set rlist, assuming 4x4 atom pair-list, to 0.900 nm, buffer size 0.000 nm
+
+Note that mdrun will redetermine rlist based on the actual pair-list setup
+Calculating fourier grid dimensions for X Y Z
+Using a fourier grid of 32x28x25, spacing 0.113 0.112 0.118
+
+Estimate for the relative computational load of the PME mesh part: 0.31
+
+This run will generate roughly 16 Mb of data
+
+There was 1 NOTE
+
+GROMACS reminds you: "What is a Unix or Linux sysadmin's favourite hangout place? Foo Bar." (Anonymous)
+
+                      :-) GROMACS - gmx mdrun, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/ice/T210
+Command line:
+  gmx_mpi mdrun -deffnm npt_eq -ntomp 8 -cpi npt_eq.cpt
+
+Reading file npt_eq.tpr, VERSION 2023.2 (single precision)
+Changing nstlist from 10 to 50, rlist from 0.9 to 1.012
+
+Using 1 MPI process
+
+Non-default thread affinity set, disabling internal thread affinity
+
+Using 8 OpenMP threads 
+
+starting mdrun 'TIP4P/Ice ice Ih, proton-disordered, 1024 molecules'
+1000000 steps,   2000.0 ps.
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:     3087.862      385.983      800.0
+                 (ns/day)    (hour/ns)
+Performance:      447.689        0.054
+
+GROMACS reminds you: "My Brothers are Protons (Protons!), My Sisters are Neurons (Neurons)" (Gogol Bordello)
+
+[WARNING] yaksa: 1 leaked handle pool objects
+2026-10-12 16:55:17 NPT eq done
+                      :-) GROMACS - gmx grompp, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/ice/T210
+Command line:
+  gmx_mpi grompp -f npt.mdp -c npt_eq.gro -t npt_eq.cpt -p /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/ice_ref/topol.top -o npt.tpr -maxwarn 0
+
+
+NOTE 1 [file npt.mdp]:
+  You have set rlist larger than the interaction cut-off, but you also have
+  verlet-buffer-tolerance > 0. Will set rlist using
+  verlet-buffer-tolerance.
+
+Generated 6 of the 6 non-bonded parameter combinations
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Cleaning up constraints and constant bonded interactions with virtual sites
+Analysing residue names:
+There are:  1024      Water residues
+Number of degrees of freedom in T-Coupling group System is 6141.00
+
+The largest distance between excluded atoms is 0.152 nm between atom 426 and 427
+
+Determining Verlet buffer for a tolerance of 0.005 kJ/mol/ps at 210 K
+
+Calculated rlist for 1x1 atom pair-list as 0.930 nm, buffer size 0.030 nm
+
+Set rlist, assuming 4x4 atom pair-list, to 0.900 nm, buffer size 0.000 nm
+
+Note that mdrun will redetermine rlist based on the actual pair-list setup
+
+Reading Coordinates, Velocities and Box size from old trajectory
+
+Will read whole trajectory
+Last frame         -1 time 2000.000   
+
+Using frame at t = 2000 ps
+
+Starting time for run is 0 ps
+Calculating fourier grid dimensions for X Y Z
+Using a fourier grid of 32x28x25, spacing 0.113 0.112 0.118
+
+Estimate for the relative computational load of the PME mesh part: 0.31
+
+This run will generate roughly 74 Mb of data
+
+There was 1 NOTE
+
+GROMACS reminds you: "My Brothers are Protons (Protons!), My Sisters are Neurons (Neurons)" (Gogol Bordello)
+
+                      :-) GROMACS - gmx mdrun, 2023.2 (-:
+
+Executable:   /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk/bin/gmx_mpi
+Data prefix:  /gpfs/spack/opt/linux-rocky8-icelake/gcc-9.5.0/gromacs-2023.2-jzxeselj2n5xcx3uozwap5zgemorxohk
+Working dir:  /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/density_scan/runs/ice/T210
+Command line:
+  gmx_mpi mdrun -deffnm npt -ntomp 8 -cpi npt.cpt
+
+Reading file npt.tpr, VERSION 2023.2 (single precision)
+Changing nstlist from 10 to 50, rlist from 0.9 to 1.012
+
+Using 1 MPI process
+
+Non-default thread affinity set, disabling internal thread affinity
+
+Using 8 OpenMP threads 
+
+starting mdrun 'TIP4P/Ice ice Ih, proton-disordered, 1024 molecules'
+5000000 steps,  10000.0 ps.
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:    15615.404     1951.926      800.0
+                         32:31
+                 (ns/day)    (hour/ns)
+Performance:      442.640        0.054
+
+GROMACS reminds you: "Inventions have long since reached their limit, and I see no hope for further development." (Julius Sextus Frontinus, 1st century A.D.)
+
+[WARNING] yaksa: 1 leaked handle pool objects
+2026-10-12 17:27:49 NPT prod done
+{"phase": "ice", "T": 210.0, "length_ps": 10000.0, "Density": 914.022, "Density_se": 0.029, "Density_drift_first_last_block": 0.231, "Temperature": 210.09, "Temperature_se": 0.024, "Temperature_drift_first_last_block": 0.071, "Pressure": 4.093, "Pressure_se": 3.54, "Pressure_drift_first_last_block": 11.791, "Potential": -64636.474, "Potential_se": 1.211, "Potential_drift_first_last_block": 4.036, "Volume": 33.515, "Volume_se": 0.001, "Volume_drift_first_last_block": -0.008}
+2026-10-12 17:27:50 density.json written

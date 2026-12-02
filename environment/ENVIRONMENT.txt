@@ -1,0 +1,7 @@
+date: 2026-10-09T00:43:56+08:00
+host: xeclogin1 (training/validation on XJTLU XEC, RTX 4090 24 GB, Slurm)
+python 3.11.16
+jax 0.10.2 | optax 0.2.8 | flax 0.12.8 | numpy 2.4.6 | scipy 1.17.1 | matplotlib 3.11.2 | chemtrain 0.3.0 (jax_md_mod from diffcg_phase/reference/chemtrain-main)
+m3md: not under version control; source tree sha256 (sorted file hashes):
+474c85d6faf299240d2ed6da24c7ecb6dea5208b18ff3780a1a1c1d400c44887  -
+precision: float32 energies/forces (float32 GPU sums are not bit-reproducible between calls)

@@ -1,0 +1,7 @@
+{
+ "phase": "liq",
+ "T": 240.0,
+ "Density": 953.02,
+ "Density_se": 1.31,
+ "note": "20-ns extension after the 10-ns production (the 10-ns 250 K mean was still drifting)"
+}

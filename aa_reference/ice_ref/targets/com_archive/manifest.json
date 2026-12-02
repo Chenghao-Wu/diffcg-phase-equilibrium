@@ -1,0 +1,468 @@
+{
+ "model": "tip4pice",
+ "phase": "ice",
+ "mapping": "com-v1",
+ "t_star_provisional_K": 270.0,
+ "gates": {
+  "ice_like_min": 0.9,
+  "pressure_tol_bar": 50.0
+ },
+ "states": [
+  {
+   "temperature_K": 255.0,
+   "dT_from_t_star": -15.0,
+   "role": "training: stable ice structure (T*-15)",
+   "preps_used": [
+    0,
+    1,
+    2
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.9951171875,
+     "ice_like_mean": 0.9997170797952047,
+     "pressure_bar": -2.08238358784,
+     "pressure_se": 3.0465462390290465,
+     "p_tensor_bar": [
+      -30.167238752240003,
+      12.199826675139999,
+      11.72026120592
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9557315247464018,
+     "density_npt": 907.8548281847201
+    },
+    {
+     "prep": 1,
+     "ice_like_min": 0.990234375,
+     "ice_like_mean": 0.9993707464410589,
+     "pressure_bar": -5.39953428198,
+     "pressure_se": 3.8958341299348973,
+     "p_tensor_bar": [
+      18.977932859880006,
+      -32.91436810432,
+      -2.262167578859999
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9555380692428399,
+     "density_npt": 907.7888323663799
+    },
+    {
+     "prep": 2,
+     "ice_like_min": 0.994140625,
+     "ice_like_mean": 0.9996761051448552,
+     "pressure_bar": 1.30334365582,
+     "pressure_se": 2.739638886895184,
+     "p_tensor_bar": [
+      -41.98472713267999,
+      38.09915279478,
+      7.7956053848
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.955666838162632,
+     "density_npt": 907.83868792816
+    }
+   ],
+   "target": "targets/com_archive/tip4pice_ice_T255_com.npz",
+   "pressure_bar": [
+    -2.059524738,
+    1.9349879463469106
+   ],
+   "density_kg_m3": [
+    907.8274494930865,
+    0.03228468483538716
+   ],
+   "enthalpy_kj_mol": [
+    -55.33125439361601,
+    0.0014861413693616004
+   ],
+   "box_nm": [
+    3.630219904581706,
+    3.1438666025797524,
+    2.9566432952880866
+   ]
+  },
+  {
+   "temperature_K": 260.0,
+   "dT_from_t_star": -10.0,
+   "role": "held-out: free-energy transfer (T*-10)",
+   "preps_used": [
+    0,
+    1,
+    2
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.994140625,
+     "ice_like_mean": 0.999539522977023,
+     "pressure_bar": -10.072881448699999,
+     "pressure_se": 3.454437840456212,
+     "p_tensor_bar": [
+      -40.496361207,
+      -1.8892532030000013,
+      12.1669699484
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9545206995336242,
+     "density_npt": 907.13371008852
+    },
+    {
+     "prep": 1,
+     "ice_like_min": 0.9912109375,
+     "ice_like_mean": 0.9988683191808192,
+     "pressure_bar": -5.86467489292,
+     "pressure_se": 5.186306905591737,
+     "p_tensor_bar": [
+      38.496654827819995,
+      -37.728195571840004,
+      -18.36248393266
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9543182048282952,
+     "density_npt": 907.10001604974
+    },
+    {
+     "prep": 2,
+     "ice_like_min": 0.9931640625,
+     "ice_like_mean": 0.9994370863511488,
+     "pressure_bar": 1.08885654782,
+     "pressure_se": 3.1927631551740725,
+     "p_tensor_bar": [
+      -36.86603590318,
+      49.60756346414,
+      -9.47495796644
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9544302780550836,
+     "density_npt": 907.17569898146
+    }
+   ],
+   "target": "targets/com_archive/tip4pice_ice_T260_com.npz",
+   "pressure_bar": [
+    -4.949566597933333,
+    3.254441384190976
+   ],
+   "density_kg_m3": [
+    907.1364750399066,
+    0.040338878509471016
+   ],
+   "enthalpy_kj_mol": [
+    -55.04276798657795,
+    0.0022600935276732583
+   ],
+   "box_nm": [
+    3.630876668294271,
+    3.1444334030151366,
+    2.9578266779581703
+   ]
+  },
+  {
+   "temperature_K": 265.0,
+   "dT_from_t_star": -5.0,
+   "role": "held-out: intermediate-temperature structure (T*-5)",
+   "preps_used": [
+    0,
+    1,
+    2
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.9931640625,
+     "ice_like_mean": 0.9994585492632367,
+     "pressure_bar": 5.46543261354,
+     "pressure_se": 3.1019603560847653,
+     "p_tensor_bar": [
+      -9.75883538474,
+      30.06480745476,
+      -3.9096741641599997
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.953493504785721,
+     "density_npt": 906.4863452291399
+    },
+    {
+     "prep": 1,
+     "ice_like_min": 0.9912109375,
+     "ice_like_mean": 0.9992829436188811,
+     "pressure_bar": -5.0646545849999995,
+     "pressure_se": 4.035403092786075,
+     "p_tensor_bar": [
+      21.525250536899996,
+      -30.68623635254,
+      -6.0329779212200005
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9533270285553301,
+     "density_npt": 906.3469356817201
+    },
+    {
+     "prep": 2,
+     "ice_like_min": 0.9892578125,
+     "ice_like_mean": 0.999192214035964,
+     "pressure_bar": 8.00016780732,
+     "pressure_se": 2.0671148304496816,
+     "p_tensor_bar": [
+      -39.10000436856,
+      54.280936406340004,
+      8.8195712608
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.953374576013297,
+     "density_npt": 906.4326723513399
+    }
+   ],
+   "target": "targets/com_archive/tip4pice_ice_T265_com.npz",
+   "pressure_bar": [
+    2.80031527862,
+    3.999980576718877
+   ],
+   "density_kg_m3": [
+    906.4219844207333,
+    0.04059732903135672
+   ],
+   "enthalpy_kj_mol": [
+    -54.749110602899556,
+    0.001956502474124096
+   ],
+   "box_nm": [
+    3.6318267822265624,
+    3.145253435770671,
+    2.9586166381835937
+   ]
+  },
+  {
+   "temperature_K": 270.0,
+   "dT_from_t_star": 0.0,
+   "role": "retention / density / DiffTTC sampling at T*",
+   "preps_used": [
+    0,
+    1,
+    2
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.9931640625,
+     "ice_like_mean": 0.999280992445055,
+     "pressure_bar": 0.507110554119999,
+     "pressure_se": 3.9238562057960427,
+     "p_tensor_bar": [
+      -18.46744182726,
+      18.57457575116,
+      1.4141977259399992
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9522531169242543,
+     "density_npt": 905.77025915462
+    },
+    {
+     "prep": 1,
+     "ice_like_min": 0.9892578125,
+     "ice_like_mean": 0.9991170938436563,
+     "pressure_bar": -7.3045214752,
+     "pressure_se": 4.683717491857049,
+     "p_tensor_bar": [
+      22.77859056138,
+      -29.59644902532,
+      -15.095705883840001
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9521740209323133,
+     "density_npt": 905.6561397305599
+    },
+    {
+     "prep": 2,
+     "ice_like_min": 0.98828125,
+     "ice_like_mean": 0.9989258788086913,
+     "pressure_bar": 0.0064361358000002864,
+     "pressure_se": 5.196406672835119,
+     "p_tensor_bar": [
+      -36.95219273578,
+      41.521470082099995,
+      -4.54996885802
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9521151997189348,
+     "density_npt": 905.69182955168
+    }
+   ],
+   "target": "targets/com_archive/tip4pice_ice_T270_com.npz",
+   "pressure_bar": [
+    -2.2636582617600003,
+    2.673667879665127
+   ],
+   "density_kg_m3": [
+    905.7060761456199,
+    0.038463561718912576
+   ],
+   "enthalpy_kj_mol": [
+    -54.4570866924795,
+    0.002942902473917783
+   ],
+   "box_nm": [
+    3.632733408610026,
+    3.146043332417806,
+    2.9594732920328775
+   ]
+  },
+  {
+   "temperature_K": 275.0,
+   "dT_from_t_star": 5.0,
+   "role": "held-out: free-energy transfer, superheated metastable ice (T*+5)",
+   "preps_used": [
+    0,
+    1,
+    2
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.990234375,
+     "ice_like_mean": 0.9988439295079921,
+     "pressure_bar": 8.5445964766,
+     "pressure_se": 3.938580427999093,
+     "p_tensor_bar": [
+      -4.513180607860001,
+      31.268778795439992,
+      -1.121808689759999
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9509016571307456,
+     "density_npt": 905.1266909205799
+    },
+    {
+     "prep": 1,
+     "ice_like_min": 0.984375,
+     "ice_like_mean": 0.9987161276223776,
+     "pressure_bar": -4.47991971932,
+     "pressure_se": 2.541368873387002,
+     "p_tensor_bar": [
+      17.37822215274,
+      -41.41241028338,
+      10.59442877174
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.950868113102971,
+     "density_npt": 904.9832004140601
+    },
+    {
+     "prep": 2,
+     "ice_like_min": 0.9912109375,
+     "ice_like_mean": 0.9990585586288712,
+     "pressure_bar": -5.2878926781199995,
+     "pressure_se": 3.251493980405399,
+     "p_tensor_bar": [
+      -48.46355029734,
+      48.857351114020005,
+      -16.257478797380003
+     ],
+     "pressure_flag": true,
+     "q_mean": 0.9509696259535444,
+     "density_npt": 904.9597553009401
+    }
+   ],
+   "target": "targets/com_archive/tip4pice_ice_T275_com.npz",
+   "pressure_bar": [
+    -0.40773864027999956,
+    4.482240254948046
+   ],
+   "density_kg_m3": [
+    905.0232155451935,
+    0.05217848635802439
+   ],
+   "enthalpy_kj_mol": [
+    -54.165283049875484,
+    0.0016132492058079442
+   ],
+   "box_nm": [
+    3.633766682942708,
+    3.146936670939128,
+    2.960023307800293
+   ]
+  },
+  {
+   "temperature_K": 280.0,
+   "dT_from_t_star": 10.0,
+   "role": "held-out: free-energy transfer, superheated metastable ice (T*+10)",
+   "preps_used": [
+    0,
+    1,
+    2
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.9853515625,
+     "ice_like_mean": 0.9987034449925075,
+     "pressure_bar": -1.7409777047400006,
+     "pressure_se": 3.708121809703077,
+     "p_tensor_bar": [
+      -26.944980590859995,
+      20.294740633740002,
+      1.4273070378000008
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9498435227097284,
+     "density_npt": 904.26582310774
+    },
+    {
+     "prep": 1,
+     "ice_like_min": 0.98828125,
+     "ice_like_mean": 0.9985180834790209,
+     "pressure_bar": 14.730444030120001,
+     "pressure_se": 2.7472915029655947,
+     "p_tensor_bar": [
+      34.822109370439996,
+      -19.58004596374,
+      28.94926855508
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9496499122644154,
+     "density_npt": 904.35919820518
+    },
+    {
+     "prep": 2,
+     "ice_like_min": 0.990234375,
+     "ice_like_mean": 0.9985814966283716,
+     "pressure_bar": 3.3693198366800012,
+     "pressure_se": 4.052105816414157,
+     "p_tensor_bar": [
+      -42.79415687876,
+      40.94474476015999,
+      11.95737148318
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.9497498903049711,
+     "density_npt": 904.3018515349198
+    }
+   ],
+   "target": "targets/com_archive/tip4pice_ice_T280_com.npz",
+   "pressure_bar": [
+    5.452928720686668,
+    4.8676826443404
+   ],
+   "density_kg_m3": [
+    904.3089576159465,
+    0.03363823549707861
+   ],
+   "enthalpy_kj_mol": [
+    -53.86549248792025,
+    0.0015603940720407125
+   ],
+   "box_nm": [
+    3.635006586710612,
+    3.1480066299438483,
+    2.9603434244791664
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+2026-10-12 08:57:41 NPT prod done
+{"phase": "liq", "T": 300.0, "length_ps": 4.0, "Density": 1004.284, "Density_se": 3.518, "Density_drift_first_last_block": -24.208, "Temperature": 291.519, "Temperature_se": 2.585, "Temperature_drift_first_last_block": 20.42, "Pressure": 267.607, "Pressure_se": 136.035, "Pressure_drift_first_last_block": -248.27, "Potential": -54733.668, "Potential_se": 142.225, "Potential_drift_first_last_block": 1250.321, "Volume": 29.791, "Volume_se": 0.104, "Volume_drift_first_last_block": 0.72}
+2026-10-12 08:57:42 density.json written
+2026-10-12 08:57:45 NPT prod done
+{"phase": "ice", "T": 290.0, "length_ps": 4.0, "Density": 907.42, "Density_se": 1.22, "Density_drift_first_last_block": -12.338, "Temperature": 277.147, "Temperature_se": 1.595, "Temperature_drift_first_last_block": 17.608, "Pressure": 640.938, "Pressure_se": 167.41, "Pressure_drift_first_last_block": -1530.096, "Potential": -62401.01, "Potential_se": 81.191, "Potential_drift_first_last_block": 779.421, "Volume": 33.759, "Volume_se": 0.045, "Volume_drift_first_last_block": 0.459}
+2026-10-12 08:57:45 density.json written

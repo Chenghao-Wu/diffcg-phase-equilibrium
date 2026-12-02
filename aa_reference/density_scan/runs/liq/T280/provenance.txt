@@ -1,0 +1,6 @@
+2026-10-12 09:00:51 liq T280 | start /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/runs/tip4pice/liq/T300/npt.gro | top /gpfs/work/che/zhenghaowu/diffcg_phase/aa_reference/topol_liq_tip4pice.top | host cpu8358n3 | job 3045498
+2026-10-12 09:00:52 GROMACS version:    2023.2 | ntomp 8 | nsteps eq/prod 2000000/5000000 | seeds 302801/302802
+2026-10-12 09:00:52 EM done
+2026-10-12 09:13:28 NPT eq done
+2026-10-12 09:44:58 NPT prod done
+2026-10-12 09:44:59 density.json written

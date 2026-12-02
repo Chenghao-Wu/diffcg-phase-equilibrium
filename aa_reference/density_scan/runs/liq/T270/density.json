@@ -1,0 +1,20 @@
+{
+ "phase": "liq",
+ "T": 270.0,
+ "length_ps": 10000.0,
+ "Density": 986.6056421246176,
+ "Density_se": 0.48385798009017394,
+ "Density_drift_first_last_block": -1.081139569085508,
+ "Temperature": 270.1886923798524,
+ "Temperature_se": 0.04490018901700544,
+ "Temperature_drift_first_last_block": 0.17987164596542016,
+ "Pressure": 3.566668454310913,
+ "Pressure_se": 2.6604499481551995,
+ "Pressure_drift_first_last_block": 3.8535969271825614,
+ "Potential": -56076.06949892523,
+ "Potential_se": 9.665406275204719,
+ "Potential_drift_first_last_block": -5.593409739078197,
+ "Volume": 30.323922980800383,
+ "Volume_se": 0.014847052018600707,
+ "Volume_drift_first_last_block": 0.03365463791905299
+}

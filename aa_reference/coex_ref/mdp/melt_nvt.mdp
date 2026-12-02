@@ -1,0 +1,32 @@
+; melt a copy of the equilibrated ice block at 400 K (lateral cell inherited from the ice)
+integrator               = md
+dt                       = 0.002
+nsteps                   = @NSTEPS@
+nstxout-compressed       = 0
+nstcalcenergy            = 100
+nstenergy                = 500
+nstlog                   = 50000
+; ---- reference physics: identical in every stage and to aa_reference/ liquid runs
+; (values that were GROMACS defaults there are written out explicitly here)
+cutoff-scheme            = Verlet
+verlet-buffer-tolerance  = 0.005
+pbc                      = xyz
+coulombtype              = PME
+rcoulomb                 = 0.9
+fourierspacing           = 0.12
+pme-order                = 4
+ewald-rtol               = 1e-5
+vdwtype                  = Cut-off
+vdw-modifier             = Potential-shift
+rvdw                     = 0.9
+DispCorr                 = EnerPres
+; rigid geometry: SETTLE + virtual M site from tip4pice.itp
+tcoupl                   = v-rescale
+tc-grps                  = System
+tau-t                    = 0.5
+ref-t                    = 400
+gen-vel                  = yes
+gen-temp                 = 400
+gen-seed                 = @SEED@
+ld-seed                  = @SEED@
+pcoupl                   = no

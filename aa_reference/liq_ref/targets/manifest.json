@@ -1,0 +1,147 @@
+{
+ "model": "tip4pice",
+ "phase": "liq",
+ "mapping": "o-site-v1",
+ "t_star_provisional_K": 270.0,
+ "gates": {
+  "crystalline_max": 0.05,
+  "pressure_tol_bar": 50.0
+ },
+ "states": [
+  {
+   "temperature_K": 260.0,
+   "dT_from_t_star": -10.0,
+   "role": "liquid structure (T*-10)",
+   "preps_used": [
+    0
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.025,
+     "ice_like_mean": 0.05394117647058825,
+     "pressure_bar": 19.5392152048,
+     "pressure_se": 11.251632707476315,
+     "p_tensor_bar": [
+      20.262608957777775,
+      28.737421227177776,
+      9.617615497022223
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.7653081309836228,
+     "density_npt": 980.773057352,
+     "crystalline_max": 0.01
+    }
+   ],
+   "target": "targets/tip4pice_liq_T260_osite.npz",
+   "pressure_bar": [
+    19.5392152048,
+    11.251632707476315
+   ],
+   "density_kg_m3": [
+    980.773057352,
+    0.5432235112558781
+   ],
+   "enthalpy_kj_mol": [
+    -50.290336339056,
+    0.008358252036826445
+   ],
+   "box_nm": [
+    3.124639892578125,
+    3.124639892578125,
+    3.124639892578125
+   ]
+  },
+  {
+   "temperature_K": 280.0,
+   "dT_from_t_star": 10.0,
+   "role": "liquid structure (T*+10)",
+   "preps_used": [
+    0
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.016,
+     "ice_like_mean": 0.034859045504994454,
+     "pressure_bar": 5.584048647333331,
+     "pressure_se": 5.434191625444851,
+     "p_tensor_bar": [
+      2.2495519934666666,
+      6.6233752529555545,
+      7.879218847466669
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.7298809837050453,
+     "density_npt": 990.5569065364,
+     "crystalline_max": 0.007
+    }
+   ],
+   "target": "targets/tip4pice_liq_T280_osite.npz",
+   "pressure_bar": [
+    5.584048647333331,
+    5.434191625444851
+   ],
+   "density_kg_m3": [
+    990.5569065364,
+    0.23213426590844077
+   ],
+   "enthalpy_kj_mol": [
+    -48.341561873433605,
+    0.011472822238732543
+   ],
+   "box_nm": [
+    3.1141300201416016,
+    3.1141300201416016,
+    3.1141300201416016
+   ]
+  },
+  {
+   "temperature_K": 300.0,
+   "dT_from_t_star": 30.0,
+   "role": "liquid structure (T*+30)",
+   "preps_used": [
+    0
+   ],
+   "preps_excluded_phase": [],
+   "per_prep": [
+    {
+     "prep": 0,
+     "ice_like_min": 0.01,
+     "ice_like_mean": 0.02494006659267481,
+     "pressure_bar": 7.8102426978,
+     "pressure_se": 2.258164951678666,
+     "p_tensor_bar": [
+      9.53430782188889,
+      10.051470998466666,
+      3.8449495172444457
+     ],
+     "pressure_flag": false,
+     "q_mean": 0.6993147667094214,
+     "density_npt": 992.6401739304001,
+     "crystalline_max": 0.005
+    }
+   ],
+   "target": "targets/tip4pice_liq_T300_osite.npz",
+   "pressure_bar": [
+    7.8102426978,
+    2.258164951678666
+   ],
+   "density_kg_m3": [
+    992.6401739304001,
+    0.18664668605181342
+   ],
+   "enthalpy_kj_mol": [
+    -46.5163827718864,
+    0.009390668967140877
+   ],
+   "box_nm": [
+    3.1119598388671874,
+    3.1119598388671874,
+    3.1119598388671874
+   ]
+  }
+ ]
+}
